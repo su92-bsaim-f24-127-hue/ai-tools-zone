@@ -33,6 +33,22 @@ Run once after a batch of merges is live on https://aitoolszone.tech.
 7. **Performance report**: watch daily impressions (the headline metric)
    for the pillar page and the newest articles.
 
+## Automated verification script (run first)
+
+`scripts/verify_live.py` (added in the round-4 guardrails PR) checks the
+live site end to end: ratings remnants, WhatsApp number on every order
+link, homepage title vs repo, one H1 per page, sitemap/robots 200, every
+sitemap URL 200, no future dates, /refund-policy/ <-> /terms/ cross-links,
+and no "Direct Settlement" card on the homepage.
+
+Run it from the repo root after a deploy:
+
+    python3 scripts/verify_live.py https://aitoolszone.tech
+
+Exit code 0 = all checks PASS. Reference run on the fully merged local
+simulation (29 Nov 2026): 7/7 PASS — and its first run caught a real
+problem (a merge that had silently not applied), so do not skip it.
+
 ## PageSpeed Insights (after deploy)
 
 8. Run https://pagespeed.web.dev/ on the homepage and one product page
