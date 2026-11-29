@@ -2939,7 +2939,7 @@
       "dateLabel": "16 November 2026",
       "dateModified": "2026-11-16",
       "dateModifiedLabel": "16 November 2026",
-      "summary": "Anthropic Claude Pro costs $20 USD/month (about PKR 5,532 at the interbank rate of USD/PKR 276.61, before bank foreign-exchange margins and fees). On AI Tools Zone, verified private accounts are available for PKR 2,200/month payable via JazzCash, Easypaisa, SadaPay, or Raast with 15–30 minute WhatsApp activation and a 30-day replacement warranty.",
+      "summary": "Anthropic Claude Pro costs $20 USD/month (about PKR 5,532 at the interbank rate of USD/PKR 276.61, before bank foreign-exchange margins and fees). On AI Tools Zone, verified private accounts are available for PKR 2,200/month payable via JazzCash, Easypaisa, SadaPay, or Raast with 15–30 minute WhatsApp activation and the replacement warranty stated on the [Claude Pro listing](/products/claude-pro/).",
       "include_faq_schema": true,
       "keywords": [
         "Claude Pro price in Pakistan",
@@ -2955,7 +2955,7 @@
           "heading": "How much does Claude Pro cost in Pakistan?",
           "paragraphs": [
             "Directly through Anthropic, Claude Pro is billed at $20.00 USD per month. Converted at the interbank rate (USD/PKR 276.61, 17 November 2026) that is about PKR 5,532 before your bank's foreign-exchange margin and fees. The Federal Board of Revenue (FBR) Advance Withholding Tax under Section 236Y adds only 0.5% for Active Taxpayers List filers and 1% for non-filers in Tax Year 2027 (from 1 July 2026) — not the 5% / 10%–16% figures quoted in older guides.",
-            "Through verified domestic platforms like [AI Tools Zone](/products/claude-pro/), Pakistani professionals can purchase a dedicated Private Claude Pro Account for PKR 2,200 per month payable directly via JazzCash or Easypaisa, backed by a 30-day replacement warranty and zero international banking hurdles."
+            "Through verified domestic platforms like [AI Tools Zone](/products/claude-pro/), Pakistani professionals can purchase a dedicated Private Claude Pro Account for PKR 2,200 per month payable directly via JazzCash or Easypaisa, backed by the replacement warranty stated on the [Claude Pro listing](/products/claude-pro/) and zero international banking hurdles."
           ]
         },
         {
@@ -3014,7 +3014,8 @@
                 "15–30 min WhatsApp Support + 7-Day Warranty"
               ]
             ]
-          }
+          },
+          "paragraphs": []
         },
         {
           "heading": "Why Claude Pro is popular among Pakistani professionals",
@@ -3109,7 +3110,7 @@
         ],
         [
           "Does AI Tools Zone include a warranty on Claude Pro?",
-          "Yes. Every Claude Pro subscription purchased through AI Tools Zone includes a 30-day replacement warranty and direct WhatsApp customer support."
+          "Yes. Every Claude Pro subscription purchased through AI Tools Zone includes the replacement warranty stated on the [Claude Pro listing](/products/claude-pro/), plus direct WhatsApp customer support."
         ]
       ],
       "related": [
