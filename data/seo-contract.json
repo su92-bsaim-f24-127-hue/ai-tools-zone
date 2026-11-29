@@ -1,6 +1,6 @@
 {
-  "expected_pages": 115,
-  "reason": "Add the Descript price in Pakistan guide (PKR 5,320 Creator vs official $35/$24), increasing verified routes from 114 to 115.",
+  "expected_pages": 118,
+  "reason": "Rebased 2026-11-29 onto main (117) + Descript price guide route = 118 expected pages.",
   "routes": [
     "/",
     "/about/",
@@ -34,13 +34,17 @@
     "/blog/cursor-ai-pro-price-pakistan/",
     "/blog/cursor-vs-copilot-pakistan/",
     "/blog/deepseek-vs-chatgpt-plus-pakistan/",
+    "/blog/descript-price-in-pakistan/",
     "/blog/elevenlabs-price-in-pakistan/",
     "/blog/faceless-youtube-automation-ai-tools-pakistan/",
     "/blog/free-ai-tools-pakistan/",
+    "/blog/github-copilot-price-in-pakistan/",
     "/blog/google-ai-plus-free-pakistani-students/",
+    "/blog/grammarly-premium-price-in-pakistan/",
     "/blog/how-to-earn-money-with-ai-pakistan/",
     "/blog/how-to-pay-for-chatgpt-plus-pakistan/",
     "/blog/jazzcash-easypaisa-ai-tools-pakistan/",
+    "/blog/quillbot-premium-price-in-pakistan/",
     "/blog/runway-ai-subscription-pakistan/",
     "/blog/where-to-buy-ai-tools-pakistan/",
     "/buy-ai-tools-in-pakistan/",
@@ -115,8 +119,7 @@
     "/use-cases/ai-tools-for-business/",
     "/use-cases/ai-tools-for-creators/",
     "/use-cases/ai-tools-for-developers/",
-    "/use-cases/ai-tools-for-students/",
-    "/blog/descript-price-in-pakistan/"
+    "/use-cases/ai-tools-for-students/"
   ],
   "product_slugs": {
     "chatgpt": "chatgpt-plus",
