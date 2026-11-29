@@ -1,6 +1,6 @@
 {
-  "expected_pages": 117,
-  "reason": "Expand public educational and commercial guidance with the QuillBot Premium price in Pakistan article, increasing verified public routes from 116 to 117.",
+  "expected_pages": 118,
+  "reason": "Expand public educational and commercial guidance with the December AI tools deals in Pakistan article (verified vendor deal end dates and everyday PKR prices), increasing verified public routes from 117 to 118.",
   "routes": [
     "/",
     "/about/",
@@ -118,7 +118,8 @@
     "/use-cases/ai-tools-for-business/",
     "/use-cases/ai-tools-for-creators/",
     "/use-cases/ai-tools-for-developers/",
-    "/use-cases/ai-tools-for-students/"
+    "/use-cases/ai-tools-for-students/",
+    "/blog/december-ai-tools-deals-pakistan/"
   ],
   "product_slugs": {
     "chatgpt": "chatgpt-plus",
