@@ -88,8 +88,38 @@ def evaluate_period(target_text, p):
         return "mismatch"
     return "not applicable"
 
+def content_rules_errors():
+    """CONTENT_RULES.md (round 4): checks for articles published on/after 2026-11-29."""
+    import re as _re
+    errs=[]
+    try:
+        _blog=json.loads((ROOT/'data/blog-content.json').read_text())
+        _cat=json.loads((ROOT/'data/catalog.json').read_text())
+    except Exception:
+        return errs
+    _arts=_blog if isinstance(_blog,list) else _blog.get('articles',[])
+    _prods=_cat if isinstance(_cat,list) else _cat.get('products',[])
+    _catw={p['name']:p.get('warranty') for p in _prods}
+    for _a in _arts:
+        if (_a.get('datePublished') or '') < '2026-11-29': continue
+        _txt=json.dumps(_a, ensure_ascii=False)
+        _refs=[r.get('url','') if isinstance(r,dict) else str(r) for r in _a.get('references',[])]
+        if ('FBR' in _txt or '236Y' in _txt) and not any('fbr.gov.pk' in u for u in _refs):
+            errs.append(_a.get('path','?')+' states a tax rate without an fbr.gov.pk primary source (CONTENT_RULES 1)')
+        if _re.search(r'\$\s?\d', _txt) and not _refs:
+            errs.append(_a.get('path','?')+' states a vendor price without any primary-source reference (CONTENT_RULES 1)')
+        for _m in _re.finditer(r'(\d+)[ -]day[s]? (replacement )?warranty', _txt, _re.I):
+            _ctx=_txt[max(0,_m.start()-160):_m.start()]
+            for _name,_w in _catw.items():
+                if _name.split()[0] in _ctx and _w and _w!='No Warranty' and not _w.startswith(_m.group(1)):
+                    errs.append(_a.get('path','?')+' warranty claim '+_m.group(0)+' conflicts with catalog for '+_name+' (CONTENT_RULES 3)')
+        if _re.search(r'\d+% off', _txt) and not (_refs and 'end' in _txt.lower()):
+            errs.append(_a.get('path','?')+' sale claim without an end date and source (CONTENT_RULES 4)')
+    return errs
+
 def run():
     errors=[]; warnings=[]; checks=0
+    for _e in content_rules_errors(): errors.append(_e)
     def check(value,message):
         nonlocal checks
         checks+=1
