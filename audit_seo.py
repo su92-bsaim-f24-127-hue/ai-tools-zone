@@ -16,7 +16,7 @@ ROOT=Path(__file__).parent
 ORIGIN='https://aitoolszone.tech'
 SETTINGS=json.loads((ROOT/'data/site-settings.json').read_text(encoding='utf-8'))
 WHATSAPP_NUMBER=''.join(ch for ch in SETTINGS['whatsappNumber'] if ch.isdigit())
-FOLDERS=('products','categories','use-cases','compare','alternatives','guides','pricing','blog','about','privacy','terms','refund-policy','faq','buy-ai-tools-in-pakistan','how-to-buy-chatgpt-plus-in-pakistan','best-ai-tools-for-students-pakistan','ai-video-editing-tools-pakistan','ai-image-generator-subscriptions-pakistan')
+FOLDERS=tuple(sorted({path.strip('/').split('/')[0] for path in json.loads((ROOT/'data/page-state.json').read_text()) if path.strip('/')}))
 
 class Page(HTMLParser):
     def __init__(self, text):
@@ -108,6 +108,12 @@ def run():
         lastmod=node.find('{*}lastmod')
         check(lastmod is not None and date.fromisoformat(lastmod.text)<=content_date(),path+' invalid lastmod')
         check(lastmod is not None and lastmod.text==states.get(path,{}).get('lastmod'),path+' lastmod differs from source record')
+    _blog=json.loads((ROOT/'data/blog-content.json').read_text())
+    _arts=_blog if isinstance(_blog,list) else _blog.get('articles',[])
+    for _a in _arts:
+        for _k in ('datePublished','dateModified'):
+            _v=_a.get(_k)
+            if _v: check(date.fromisoformat(_v)<=content_date(),_a.get('path','?')+' '+_k+' is in the future')
     catalog=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
     products_checked = 0
     badge_conflicts = 0
