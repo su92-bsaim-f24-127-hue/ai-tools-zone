@@ -112,7 +112,7 @@
     "lastmod": "2026-11-30"
   },
   "/products/descript-creator/": {
-    "sha256": "847e7d6083320d95a079e2e3f601976fa79dfd404653573d49a29e99dd4eff19",
+    "sha256": "fa6ac6a5b9c3e2bacac0a95ba6a7fd49c72597a559ea47d81bc4ae56b7d1969e",
     "lastmod": "2026-11-30"
   },
   "/products/grammarly-premium/": {
@@ -419,6 +419,10 @@
     "sha256": "bfa82db2f1df8456589d93118d3829c69430e68c6c290ffb2a66c7fd4a8d552d",
     "lastmod": "2026-11-30"
   },
+  "/blog/descript-price-in-pakistan/": {
+    "sha256": "1fcd98ccb3d8760c13abc3fbf3a39223d4d07705320b5e1fef1c6caedecd765a",
+    "lastmod": "2026-11-30"
+  },
   "/blog/december-ai-tools-deals-pakistan/": {
     "sha256": "72eb5c839b01b13788259246929ca7debf19a3b660bf0e11d602f66f93624c6d",
     "lastmod": "2026-11-30"
@@ -436,7 +440,7 @@
     "lastmod": "2026-11-30"
   },
   "/ai-video-editing-tools-pakistan/": {
-    "sha256": "23cb41ceff830bec886fd7c2e9681e3ff7ad740733929ee5bd7b329f12923a55",
+    "sha256": "7c6a72321ff976016c0bed74772086a3db838cdcbb6176680349adc2290cd2b7",
     "lastmod": "2026-11-30"
   },
   "/ai-image-generator-subscriptions-pakistan/": {
@@ -472,7 +476,7 @@
     "lastmod": "2026-11-30"
   },
   "/blog/": {
-    "sha256": "9775bca60b8b1e21650885bbfc451cc4e188fc921a036937677d058e57d9c8b6",
+    "sha256": "11c018357dc341a0fc5376b6eea65a144305dcba1a407e4fe6043ce30db9a6ce",
     "lastmod": "2026-11-30"
   }
 }
