@@ -274,7 +274,7 @@ PRODUCT_GUIDES = {
     ],
     'capcut': [
         ('/ai-video-editing-tools-pakistan/', 'Best AI video editing tools in Pakistan (CapCut, Descript & Runway)'),
-        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-3 comparison'),
+        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-4.5 comparison'),
         ('/blog/best-ai-video-generators-pakistan/', 'Best AI video generators in Pakistan (2026)'),
         ('/blog/faceless-youtube-automation-ai-tools-pakistan/', 'Faceless YouTube channel automation with AI'),
         ('/pricing/', 'Compare AI subscription prices in PKR')
@@ -287,13 +287,13 @@ PRODUCT_GUIDES = {
     ],
     'runway': [
         ('/blog/runway-ai-subscription-pakistan/', 'Runway AI subscription in Pakistan — price & how to buy'),
-        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-3 comparison'),
+        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-4.5 comparison'),
         ('/blog/best-ai-video-generators-pakistan/', 'Best AI video generators in Pakistan (2026)'),
         ('/use-cases/ai-tools-for-creators/', 'AI tools for creators & video editors in Pakistan'),
         ('/pricing/', 'Compare AI subscription prices in PKR')
     ],
     'veo': [
-        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-3 comparison'),
+        ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-4.5 comparison'),
         ('/blog/best-ai-video-generators-pakistan/', 'Best AI video generators in Pakistan (2026)'),
         ('/pricing/', 'Compare AI subscription prices in PKR')
     ],
@@ -407,7 +407,7 @@ def home_discovery():
                 ('/compare/chatgpt-vs-gemini/', 'ChatGPT Plus vs Gemini Pro (reasoning & context limits)'),
                 ('/compare/chatgpt-vs-claude/', 'ChatGPT Plus vs Claude Pro (coding & technical writing)'),
                 ('/compare/canva-vs-adobe/', 'Canva Pro vs Adobe Creative Cloud (design workflow & ROI)'),
-                ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-3 (timeline editing vs generative video)'),
+                ('/compare/capcut-vs-runway/', 'CapCut Pro vs Runway Gen-4.5 (timeline editing vs generative video)'),
                 ('/compare/leonardo-vs-midjourney/', 'Leonardo AI vs Midjourney (image generation & token plans)'),
                 ('/compare/replit-vs-lovable/', 'Replit Core vs Lovable Pro (cloud IDE vs full-stack AI builder)'),
             ])
@@ -706,9 +706,9 @@ def build_pages(products, origin, shell, write):
                 ('EDITORIAL GUIDE', 'Gamma App in Pakistan: AI Presentations & Pitch Decks Guide (2026)', 'How Pakistani professionals and agencies use Gamma App for AI presentations and pitch decks. Review Plus/Pro credits, exports, and PKR payment methods.', '/products/gamma-pro/', 'Read guide →'),
                 ('COMPARISON GUIDE', 'Helium 10 vs Semrush vs vidIQ: choose by channel', 'Informational comparison. AI Tools Zone does not list these tools.', '/compare/helium10-vs-semrush-vs-vidiq/', 'Compare tools →'),
                 ('HEAD-TO-HEAD COMPARISON', 'ChatGPT Plus vs Claude Pro in Pakistan (2026)', 'Compare OpenAI and Anthropic current models on coding, context windows, PKR pricing, and Easypaisa payment.', '/compare/chatgpt-vs-claude/', 'Compare ChatGPT & Claude →'),
-                ('CREATOR COMPARISON', 'CapCut Pro vs Runway Gen-3 in Pakistan (2026)', 'Timeline editing vs generative text-to-video AI. Compare CapCut Pro with Runway Gen-3 in PKR with local payment.', '/compare/capcut-vs-runway/', 'Compare CapCut & Runway →'),
+                ('CREATOR COMPARISON', 'CapCut Pro vs Runway Gen-4.5 in Pakistan (2026)', 'Timeline editing vs generative text-to-video AI. Compare CapCut Pro with Runway Gen-4.5 in PKR with local payment.', '/compare/capcut-vs-runway/', 'Compare CapCut & Runway →'),
                 ('EDITORIAL GUIDE', 'Grammarly vs QuillBot in Pakistan: Best AI Writing Tools (2026)', 'Compare Grammarly Premium vs QuillBot in Pakistan. Review grammar checks, paraphrasing, thesis writing workflows, and PKR pricing via Easypaisa.', '/compare/grammarly-vs-quillbot-vs-wordai/', 'Read guide →'),
-                ('EDITORIAL GUIDE', 'Runway Gen-3 Alpha in Pakistan: AI Video Generator Guide (2026)', 'Explore Runway Gen-3 Alpha in Pakistan for high-definition AI cinematography. Compare monthly credits in PKR, camera controls, and local payment methods.', '/compare/capcut-vs-runway/', 'Read guide →'),
+                ('EDITORIAL GUIDE', 'Runway Gen-4.5 in Pakistan: AI Video Generator Guide (2026)', 'Explore Runway Gen-4.5 in Pakistan for high-definition AI cinematography. Compare monthly credits in PKR, camera controls, and local payment methods.', '/compare/capcut-vs-runway/', 'Read guide →'),
                 ('EDITORIAL GUIDE', 'HeyGen AI Video in Pakistan: Avatar Creation & Pricing Guide (2026)', 'Complete guide to HeyGen AI video avatars in Pakistan. Review video translation, digital twin generation, and flat PKR pricing via local wallets.', '/categories/ai-video/', 'Read guide →'),
                 ('EDITORIAL GUIDE', 'DeepSeek AI in Pakistan: Pricing, Local Access & Guide (2026)', 'How to access DeepSeek V3 and R1 reasoning models in Pakistan. Compare open-weights coding, local PKR pricing, and payment via Easypaisa and JazzCash.', '/blog/ai-subscription-vs-api-credits-pakistan/', 'Read guide →'),
                 ('EDITORIAL GUIDE', 'Perplexity AI Pro in Pakistan: Pricing, Search Features & Guide (2026)', 'Complete guide to Perplexity AI Pro in Pakistan. Compare Pro Search, current models in PKR with Easypaisa, JazzCash, and bank transfer.', '/categories/ai-assistants/', 'Read guide →'),
