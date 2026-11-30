@@ -1,6 +1,6 @@
 {
   "/": {
-    "sha256": "437a6cf99d85ee3f7bb8457b13d2fe67c23f05e7fe459c4cdec4ee4c9dae4671",
+    "sha256": "f8e040871decae06ca7a7bc505bab2eaa3e03f177903d11d46ede93b559c2d3a",
     "lastmod": "2026-11-30"
   },
   "/products/chatgpt-plus/": {
@@ -12,7 +12,7 @@
     "lastmod": "2026-11-30"
   },
   "/products/veo-3-ultra/": {
-    "sha256": "f463f9a7c71362500bd2cfa43cb9b75605bb56b7ecdaece530dc2e42fc884b27",
+    "sha256": "6ad509433ac998cc6b08638dee7befc12db9a13ec310f785e62e19a3ccf20cd1",
     "lastmod": "2026-11-30"
   },
   "/products/leonardo-ai-essential/": {
@@ -32,7 +32,7 @@
     "lastmod": "2026-11-30"
   },
   "/products/capcut-pro/": {
-    "sha256": "b7010e8b6bbd0fcc018c6675db091660021afb6703a9a5f26d9fe8adf99946d8",
+    "sha256": "be4d11f8b7f036084ab65bbfdda1225527302ef0356ffcce35f632584cfb845c",
     "lastmod": "2026-11-30"
   },
   "/products/adobe-creative-cloud/": {
@@ -108,7 +108,7 @@
     "lastmod": "2026-11-30"
   },
   "/products/runway-ml-gen-3/": {
-    "sha256": "e20747e30d356cc709c6789fe9b3ff38d3257a550cb80d7dc00336b8800e8f7e",
+    "sha256": "7fb2f8c559fb9f0686b3a547f58748afcb5f2856960fb279d6ac5f77774c44ea",
     "lastmod": "2026-11-30"
   },
   "/products/descript-creator/": {
@@ -252,7 +252,7 @@
     "lastmod": "2026-11-30"
   },
   "/compare/capcut-vs-runway/": {
-    "sha256": "d997fc49f6552a3924db29ef0a765876fccbf735bda6f3f1efc7969bf0af3182",
+    "sha256": "2855cf926aaf7615593666347048e975d2f8d58f817e5d0717b535cd439071dc",
     "lastmod": "2026-11-30"
   },
   "/compare/elevenlabs-vs-playht/": {
@@ -468,7 +468,7 @@
     "lastmod": "2026-11-30"
   },
   "/guides/": {
-    "sha256": "f495c6c6e8e8dfead39dba2a67665806994bb658fb87fb2d1b9a341101e0fe5d",
+    "sha256": "3a22169f472ff6691bb466019d48eb2894ef4a67216d1beab7941423005d6ac7",
     "lastmod": "2026-11-30"
   },
   "/pricing/": {
