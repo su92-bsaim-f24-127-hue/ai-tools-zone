@@ -4229,8 +4229,8 @@
       "meta_description": "Runway AI in Pakistan for PKR 3,500/month at AI Tools Zone — private access, JazzCash & Easypaisa, 7-day warranty. Official plans, credits and Gen-4.5 explained.",
       "datePublished": "2026-11-23",
       "dateLabel": "23 November 2026",
-      "dateModified": "2026-11-23",
-      "dateModifiedLabel": "23 November 2026",
+      "dateModified": "2026-11-30",
+      "dateModifiedLabel": "30 November 2026",
       "summary": "AI Tools Zone sells Runway in Pakistan for PKR 3,500 per month — private access, delivery in 15 to 30 minutes over WhatsApp, and a 7-day replacement warranty, payable by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer. Bought directly from Runway, plans run from a free tier to $95/month. This guide gives the real official prices in PKR, explains what the credits actually buy on Runway's current Gen-4.5 model, and notes one important change: Runway retired its Gen-3 models in July 2026.",
       "include_faq_schema": true,
       "keywords": [
@@ -4239,7 +4239,8 @@
         "buy Runway subscription Pakistan",
         "how to pay for Runway AI in Pakistan",
         "Runway price in Pakistan",
-        "Runway ML price PKR"
+        "Runway ML price PKR",
+        "Runway Unlimited plan Pakistan"
       ],
       "sections": [
         {
@@ -4293,7 +4294,7 @@
           "heading": "Gen-3 is retired: Runway's current model is Gen-4.5",
           "paragraphs": [
             "One change matters more than any price. Runway retired Gen-3 Alpha on 8 July 2026 and Gen-3 Alpha Turbo on 30 July 2026 — the models a generation of guides (and older copies of this topic across the web) describe, with their Motion Brush and Gen-3 camera tools, are no longer available on Runway at all. Our own catalog listing still carries the 'Runway Gen-3' name from when Gen-3 was current, which is exactly why we tell buyers to confirm on WhatsApp which models their access includes before ordering.",
-            "Runway's current flagship is Gen-4.5, launched in December 2025: text-to-video and image-to-video in clips of 2 to 10 seconds, at 12 credits per second of generated video. Below it, Gen-4 and Gen-4 Turbo remain available for cheaper draft work, and a paid Runway subscription also opens third-party models inside the same workspace, including Veo 3.1, Kling 4.0 and Seedance 2.5. Paid plans remove watermarks and include 4K upscaling; Pro adds a custom voice clone, and Max adds early access to new models."
+            "Runway's current flagship is Gen-4.5, launched in December 2025: text-to-video and image-to-video in clips of 2 to 10 seconds, at 12 credits per second of generated video. Below it, Gen-4 and Gen-4 Turbo remain available for cheaper draft work, and a paid Runway subscription also opens third-party models inside the same workspace, including Veo 3.1, Kling 4.0 and Seedance 2.5. Paid plans remove watermarks and include 4K upscaling; Pro adds a custom voice clone, and Max adds early access to new models. The old Unlimited plan is the other 2026 change: Runway stopped selling it on 1 June 2026, replacing it with Max, and on 30 November 2026 the remaining legacy Unlimited subscriptions move to Max automatically at the same $95 a month — 9,500 credits a month instead of Unlimited's 2,250 credits plus relaxed-rate Explore Mode, which Max does not include."
           ]
         },
         {
@@ -4339,6 +4340,10 @@
         {
           "name": "Runway — Pricing (official)",
           "url": "https://runwayml.com/pricing"
+        },
+        {
+          "name": "Runway — Unlimited plan is switching to Max (official help centre)",
+          "url": "https://help.runwayml.com/hc/en-us/articles/52068047744019-Unlimited-plan-is-switching-to-Max"
         }
       ],
       "faq": [
@@ -4365,6 +4370,10 @@
         [
           "Does AI Tools Zone include a warranty on Runway subscriptions?",
           "Yes — the Runway listing carries a 7-day replacement warranty, like 31 of our 32 listings (Gemini Pro is the one exception, with none). If your access stops working inside the warranty window, contact us on WhatsApp and we will replace it."
+        ],
+        [
+          "What happened to Runway's Unlimited plan?",
+          "Runway stopped selling Unlimited on 1 June 2026 and replaced it with Max. The remaining legacy Unlimited subscriptions move to Max on 30 November 2026: monthly subscribers switch automatically at the same $95 a month, with 9,500 credits a month and up to one month of unused-credit rollover. Max does not include Explore Mode, Unlimited's relaxed-rate unlimited generation. Annual subscribers could cancel before the date for a refund of their remaining months or take a credits bonus to migrate."
         ]
       ],
       "related": [
