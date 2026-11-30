@@ -33,17 +33,24 @@ def audit_asset_secrets(name,text):
     if is_production_asset(name) and secret_findings(text):
         return name+' potential credential; inspect before publishing'
     return None
+def _sitemap_paths():
+    sm = ROOT/'sitemap.xml'
+    if not sm.exists(): return None
+    locs = re.findall(r'<loc>([^<]+)</loc>', sm.read_text(encoding='utf-8'))
+    return sorted(urlparse(u).path for u in locs)
 def contract_errors(contract,state,products):
+    # Page contract derived from build output (2026-11-29, round 3 section 7):
+    # expected routes = the generated sitemap. No hardcoded page count or route list.
     errors = []
     s = sorted(state)
-    r = sorted(contract['routes'])
-    if len(s) != len(r) or s != r:
-        errors.append('Unexpected public routes/page count; document reason and review contract')
+    r = _sitemap_paths()
+    if r is None:
+        errors.append('sitemap.xml missing: build the site before running the contract check')
+    elif s != r:
+        errors.append('Page-state routes differ from the generated sitemap (page missing from sitemap, or sitemap URL has no page)')
     product_slugs = {p['id']: p['slug'] for p in products}
     if product_slugs != contract['product_slugs']:
         errors.append('Product slug changed: preserve URL or implement and verify redirect before updating contract')
-    if not contract.get('reason'):
-        errors.append('Missing page-count change reason')
     return errors
 def run():
     state=json.loads((ROOT/'data/page-state.json').read_text());products=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8'))
