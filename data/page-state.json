@@ -1,458 +1,470 @@
 {
   "/": {
-    "sha256": "5f696460e4584126b043db769fdddbf126320db52384b28381d08649c8af2a44",
-    "lastmod": "2026-11-26"
+    "sha256": "eb55535ffcec6ba97fb20d6b31d888491b3fca60674ead5c91a14365b8e3249e",
+    "lastmod": "2026-11-29"
   },
   "/products/chatgpt-plus/": {
-    "sha256": "2ca789a7ee43b818d7fdaab8a7f92ab0767acd3668d8a25bd3dc20cfaea8e9d7",
-    "lastmod": "2026-11-25"
+    "sha256": "301163dc4b140d056cff2b9a60391d41d9ed6b56a9847f61d9a88e656130a04c",
+    "lastmod": "2026-11-29"
   },
   "/products/gemini-pro/": {
-    "sha256": "2725773da5fda36aaecd994d16251643d6beac73d6dde1656e226c9cb8f61bb3",
-    "lastmod": "2026-11-25"
+    "sha256": "ae329026af3336d3c598817f7a47d74b4e1fc491e2a4cac46d8ce90c8ca904fb",
+    "lastmod": "2026-11-29"
   },
   "/products/veo-3-ultra/": {
-    "sha256": "9d56d4a423d7bcec4dfd0f39f996e7a86a06426ae6a21a1540f6d8ac69d595e1",
-    "lastmod": "2026-11-25"
+    "sha256": "882ad8758ef91490e0ca97fe51318b814073022bf46297a9d82c6cc5fc66291c",
+    "lastmod": "2026-11-29"
   },
   "/products/leonardo-ai-essential/": {
-    "sha256": "ac0984d3c8bb67af97feba9f90b16ee821f5ba996bfbdd84583f091deb08b20f",
-    "lastmod": "2026-11-25"
+    "sha256": "df7f9916eb97c515d9dbaacc567843599a7b73816630cb7e221705b3169223a3",
+    "lastmod": "2026-11-29"
   },
   "/products/elevenlabs/": {
-    "sha256": "27ba927bcea8314271e31ac2cccda0612e747ac6ebe444360fd4a97c31b307cf",
-    "lastmod": "2026-11-25"
+    "sha256": "f09323911fa49e71caaf31c2310a6e68c2a82d16d678a966f6fc9b8abf1d3016",
+    "lastmod": "2026-11-29"
   },
   "/products/canva-pro-edu/": {
-    "sha256": "1001c51c3cdea9f26d7415b3d3ea5a2cda6b707cc8f2e8bfadfb13af4e7ca753",
-    "lastmod": "2026-11-25"
+    "sha256": "82b665421163f1dc1ac0b3b11e065b4a7d78d937c7cc3e05cc0b78d87181aac1",
+    "lastmod": "2026-11-29"
   },
   "/products/figma-pro-private/": {
-    "sha256": "12570c0e755489624e8963b631e81400bd3f70cb92456afe995ffba11ff5de99",
-    "lastmod": "2026-11-25"
+    "sha256": "3185f9f21c93327217337e7634b3d9a23d2b55c3251dfd099e1309bbcfebbf45",
+    "lastmod": "2026-11-29"
   },
   "/products/capcut-pro/": {
-    "sha256": "e2054a1d90c560777c28c295aa0418938cfaae10488095e557cbb87366176df5",
-    "lastmod": "2026-11-25"
+    "sha256": "74c83e328ac55700862ced5d9b51720e6bab0b73a8251fab7ed468bf9077bfe3",
+    "lastmod": "2026-11-29"
   },
   "/products/adobe-creative-cloud/": {
-    "sha256": "d2735c9e13ae62c7e69d9a1a55ed1ebe3ea12ebd33bcac0a03762bbd3c6d2a7f",
-    "lastmod": "2026-11-25"
+    "sha256": "ab78f76b8a890f87642042d24618266069636c0daed4620a6325ad0c78b0e9f2",
+    "lastmod": "2026-11-29"
   },
   "/products/lovable-pro/": {
-    "sha256": "0bea44ddaeb46f3485e413f5c4aa0cef01891a428126dcc92830e0326c05bee4",
-    "lastmod": "2026-11-25"
+    "sha256": "d12f52e5c873d7e75595c307f2357813380277bd929c6910430a7f1e37162fee",
+    "lastmod": "2026-11-29"
   },
   "/products/gamma-pro/": {
-    "sha256": "21e0bbb56607dd7961bc77777e7786edc458739e578ec0e02acdf66461bb6ced",
-    "lastmod": "2026-11-25"
+    "sha256": "5abb6291067c1a9a5e509d9fec2fecb36b4abccdafcd0aece63d3a937660c02c",
+    "lastmod": "2026-11-29"
   },
   "/products/replit-core/": {
-    "sha256": "682db30c06e399ed5f0f02543ce7ffe3d15b94887ebf481beb71b6a31221fd5f",
-    "lastmod": "2026-11-25"
+    "sha256": "3d25cafbd3af9d5a11769bc1d201c05d365135c77db4a6b90ba28b553b288816",
+    "lastmod": "2026-11-29"
   },
   "/products/n8n-starter/": {
-    "sha256": "709fb99c52a12caf2cd1ca4b602afeca394794b4467b9eeeae196a2ec5471649",
-    "lastmod": "2026-11-25"
+    "sha256": "d261fd0eb7d5582636fb8411bffe09aef0b1b712ae2ef821399c5d1118425383",
+    "lastmod": "2026-11-29"
   },
   "/products/notion-business/": {
-    "sha256": "7fb75c57b232af839793a7cc898ea6395343ac5fd66a4c2aca621e9ba7d87789",
-    "lastmod": "2026-11-25"
+    "sha256": "0e8fad18a7d8d7c1ba9faff94aebd27eeca7ebe67042c30801613e7eb0228fcf",
+    "lastmod": "2026-11-29"
   },
   "/products/nordvpn/": {
-    "sha256": "04c25b3cf3ed598259a911b2d5d8813ea6be0eeda07e857f8a64415050719580",
-    "lastmod": "2026-11-25"
+    "sha256": "89acf36588fd2bbeffc333afa95a317b7f63885cd27ddf9b1d6abd2c88de1061",
+    "lastmod": "2026-11-29"
   },
   "/products/surfshark-vpn/": {
-    "sha256": "9ffd0f8633991da2711010e7cc27e1861d6101228229946a8e7a7fa84ba3afb2",
-    "lastmod": "2026-11-25"
+    "sha256": "e364269ef515979e4473b51b24b021b2b563d4d112d4f7a524b52e27f28b21d8",
+    "lastmod": "2026-11-29"
   },
   "/products/youtube-premium/": {
-    "sha256": "645c3d93649bbdf6083e55340586601ed9edd858753a2b8f714b22e5e688c681",
-    "lastmod": "2026-11-25"
+    "sha256": "653d248d30e9dd30dc38eeb6c1e506d820776f4845e3cbdb1b06b0dc0bca943e",
+    "lastmod": "2026-11-29"
   },
   "/products/netflix-premium-4k/": {
-    "sha256": "d2ed44d5aefb9b0c1d357b259f7f2be67b319baf5b603ed754d5ccc3a37adbed",
-    "lastmod": "2026-11-25"
+    "sha256": "d0d500b57abbfdac6f63c53204476c2b6da1efe793a36becad7c446cebdfb505",
+    "lastmod": "2026-11-29"
   },
   "/products/linkedin-premium/": {
-    "sha256": "cbee2c221587266bbc4e784314cf8a58fa40da18f0e2a4af13dc4c00ae6d086e",
-    "lastmod": "2026-11-25"
+    "sha256": "a4aee0c9a40006627b3920edaa7c1588020b871a877bf1ffa176e1b2888f3429",
+    "lastmod": "2026-11-29"
   },
   "/products/windows-11-pro-key/": {
-    "sha256": "7c92af209ffb105a9de4cbbc39b744424f473498280e47280c720418a97dacf6",
-    "lastmod": "2026-11-25"
+    "sha256": "6a6b59ecb44d07116faab8e69751d4e8e4fed0fe99520b71bc33155dcedd2290",
+    "lastmod": "2026-11-29"
   },
   "/products/cursor-ai-pro/": {
-    "sha256": "162b22447d66d818282efa1b6645dbe3509e8e6f0d67c26919b3da1827bb8601",
-    "lastmod": "2026-11-25"
+    "sha256": "84bd79b281f5699680e03c4382c5f6181923511b561369f1ad99ad932ffaaca6",
+    "lastmod": "2026-11-29"
   },
   "/products/github-copilot/": {
-    "sha256": "9fa6a092b8068b52af10ce80452c19df878f67d5c84a8ec68001c311671f83e0",
-    "lastmod": "2026-11-25"
+    "sha256": "807b86d4634378d2abc1b54546bb57cb1bcd07d642f76fde4373ab1830550d10",
+    "lastmod": "2026-11-29"
   },
   "/products/claude-pro/": {
-    "sha256": "f4dc56de379f9acfc80831cb1c1fbd0b79a2f1f7844a531b69462aeb8c10c8b8",
-    "lastmod": "2026-11-25"
+    "sha256": "ad0e885e8be7d3967e4c3c514740917165f28eddc99997b5057ae691d8bea097",
+    "lastmod": "2026-11-29"
   },
   "/products/deepseek-unlimited/": {
-    "sha256": "3deadd49ff6b1e7bde443c12a9cbfab80c847addf2c7762f9ac5befd0ac9ac40",
-    "lastmod": "2026-11-25"
+    "sha256": "64a3caac7bdc7fb3883d3b14b7f9623c0a2a5669dff93a0af8affb467bd5bd7e",
+    "lastmod": "2026-11-29"
   },
   "/products/perplexity-pro/": {
-    "sha256": "d2e889f42a599662f82499a79b90567217258084de930dbc52ea3ffe2505a296",
-    "lastmod": "2026-11-25"
+    "sha256": "5c19499423ee07cad174eb0668c2f8407f21ec2bd11ab0ec8501502a3f935b0e",
+    "lastmod": "2026-11-29"
   },
   "/products/bolt-new-pro/": {
-    "sha256": "a07a9d99d4ce54938550a45f15cbbc8338b93731f7f22eb60f2638aceae131f2",
-    "lastmod": "2026-11-25"
+    "sha256": "a271985b25d5a010af1403b15eca16de147c566f52975bbbdee244a081225069",
+    "lastmod": "2026-11-29"
   },
   "/products/runway-ml-gen-3/": {
-    "sha256": "66d71aabcb213eb060a971e2fb93d74bc1b922c27dd5fbd4796f5d4a5855ea4a",
-    "lastmod": "2026-11-25"
+    "sha256": "821408d7ba43c26b451397019bf11a4cfd243d85ff895015cdb1739fe439e8ed",
+    "lastmod": "2026-11-29"
   },
   "/products/descript-creator/": {
-    "sha256": "2edca2259df79e84872ded2083a7ff8be42d94a45293bf6f16f8f8b7b5960326",
-    "lastmod": "2026-11-25"
+    "sha256": "e409b73823f673693d12ee3af8adbedbbf8a322a75247a8036eced68924312ef",
+    "lastmod": "2026-11-29"
   },
   "/products/grammarly-premium/": {
-    "sha256": "c33bd13c996effd56f447d6f8670ae8b7dd8a7d896ffbdc58535dc7350777eaa",
-    "lastmod": "2026-11-25"
+    "sha256": "9de7d070a03b6234e7ddd61b89ebef6487a87162d28bb2265e93e916093d39fb",
+    "lastmod": "2026-11-29"
   },
   "/products/quillbot-premium/": {
-    "sha256": "aa2d4687c081ec8563c8c16f6fca31a007e8f40a108ebd3deec00ed3ebc649fb",
-    "lastmod": "2026-11-25"
+    "sha256": "78f5ec0b686628c06c3a4c4304ead1b25ae0b2762f77186e753e8a23cfb0d142",
+    "lastmod": "2026-11-29"
   },
   "/products/microsoft-office-365/": {
-    "sha256": "8c9131964999f10659323dcca020f4f3140caaaf8fc3efbf3e162c893a041785",
-    "lastmod": "2026-11-25"
+    "sha256": "8401ecd3a1866e811fe12262647a2acc4ab7b12999ab575b24c1fa65e1595c11",
+    "lastmod": "2026-11-29"
   },
   "/products/coursera-plus-premium/": {
-    "sha256": "0cfeff0076cd906d7fd52217f759bd670d79f139bd28f91b2b40a00e7aaeb923",
-    "lastmod": "2026-11-25"
+    "sha256": "18226aab43d043b04232160f0b01322da1f444b5b4c2b1d2a2fcf0e2b267fe6a",
+    "lastmod": "2026-11-29"
   },
   "/about/": {
-    "sha256": "9c312e4cd1a77fe76defd0ccd2d0857b964671a01bccd008f07e3762d93408c6",
-    "lastmod": "2026-11-21"
+    "sha256": "76034f5dc7bbbf4fcc74520c5d79d318dd7d3203531bd8356b9a3110e418767f",
+    "lastmod": "2026-11-29"
   },
   "/privacy/": {
-    "sha256": "e7314e80759764cb88d1cf4e94fa5d7d19ef6bfa10d60d60cadf1ae0d60ca9e3",
-    "lastmod": "2026-11-21"
+    "sha256": "d5d9f79141c6f8286ec9d92c27803d81e3c92edf64e7037aaebea8b9c49df3ba",
+    "lastmod": "2026-11-29"
   },
   "/terms/": {
-    "sha256": "3da2fe0b553b8e6d66f85d644deb588594d8a2df646abd2aa596c38974547e50",
-    "lastmod": "2026-11-21"
+    "sha256": "bd4032790650998423a6bc648384601c1503f7fb885969ce4d4bdbe543ee5bb3",
+    "lastmod": "2026-11-29"
   },
   "/faq/": {
-    "sha256": "16d2db5f19e703ccdda378e2e569b579d3bfbfaa4128146ee731d0c14805e44d",
-    "lastmod": "2026-11-21"
+    "sha256": "9ce64a81b7861a1e22c482f0e52f38fdb00e2260491b42e668e95e8c0fa4daa6",
+    "lastmod": "2026-11-29"
   },
   "/categories/ai-assistants/": {
-    "sha256": "32e6e292aa866165f1bb0f3ee37ab3a555ad210a282a44b696b6160e242937b0",
-    "lastmod": "2026-11-25"
+    "sha256": "28b0fb8ed4e2aba81039fe66b136e34da3c81824b3db0c5670996ba2140c371e",
+    "lastmod": "2026-11-29"
   },
   "/categories/ai-video/": {
-    "sha256": "d100a21ab0a3937341473378961cf9e9279560129b5719f9b0e7fded8ab1c6e5",
-    "lastmod": "2026-11-21"
+    "sha256": "7544740f5977420b9fbecd0d8afa79132f5c42a8d2a4f349adb0d92f4f45ab27",
+    "lastmod": "2026-11-29"
   },
   "/categories/design/": {
-    "sha256": "073c4929375d3e9024eac33e2e2f0107c76e52c9774146a29f7bf6e1459a5a5e",
-    "lastmod": "2026-11-25"
+    "sha256": "eaf6b19e5f8d61b914516ce190998ea4e0e60985306edfe5942aea245db03587",
+    "lastmod": "2026-11-29"
   },
   "/categories/ai-voice/": {
-    "sha256": "be57050d8e6a2be23bd47a9f3c3b7a88c5bf73dcbfffe4bf5f352879d3fcfaa9",
-    "lastmod": "2026-11-25"
+    "sha256": "09ffbad357980204c71f26114537ed51d7e8fb91d2b4e03d1e316a969efe01d5",
+    "lastmod": "2026-11-29"
   },
   "/categories/development/": {
-    "sha256": "63fad352c8703250a878593e833481874439e8547f2b41418a27372e22d97033",
-    "lastmod": "2026-11-21"
+    "sha256": "8f47c3de9348eeba4f306912fe47dd671e7fd1618414b197977ecd869dc96cc5",
+    "lastmod": "2026-11-29"
   },
   "/categories/productivity/": {
-    "sha256": "85bb543d181a4ed4b6b448e04ead9043f22ab28cb41c83591e0fb728f0c39fe7",
-    "lastmod": "2026-11-21"
+    "sha256": "dfaf826bc2dd7bb2957a0970016d50f985947139fa17aa80f6e721aac2956a11",
+    "lastmod": "2026-11-29"
   },
   "/categories/vpn-security/": {
-    "sha256": "370de8e8190754f395aef164d2b635f6d07ec91a1e9b9dda8323b570325d582d",
-    "lastmod": "2026-11-21"
+    "sha256": "bb81dfdeaa11ef271cccbceb46c7401dd7b755ebf8626e4837ff3e4ecfc7f811",
+    "lastmod": "2026-11-29"
   },
   "/categories/entertainment/": {
-    "sha256": "6c3afabf5aa272eb587447fc7f532a6e443443a75af1146769466fbd6e7cfffc",
-    "lastmod": "2026-11-25"
+    "sha256": "fa9512fff2891407ac41ed550b25fe68dc6c6843b8f86dbe49245c1bb84e6051",
+    "lastmod": "2026-11-29"
   },
   "/categories/business/": {
-    "sha256": "abbe92f6359020d69f132310f59969b7852be7ef3bfa481268e25d74e9c28218",
-    "lastmod": "2026-11-21"
+    "sha256": "1d3b745ada22b8aeca0e332f4d16bbe0b2ff34253b5a92ee6a34fedce3287222",
+    "lastmod": "2026-11-29"
   },
   "/categories/software/": {
-    "sha256": "1c2bb443e3ba05985117276e0832222f0b3af7f3653f2e134c9df9c4eccb75bf",
-    "lastmod": "2026-11-21"
+    "sha256": "41f64c9a340c5255f68e8243eb90d89c131daf6b2df1c5148d9e3dce8a29f40b",
+    "lastmod": "2026-11-29"
   },
   "/use-cases/ai-tools-for-students/": {
-    "sha256": "042fa85d04205bacd3dd5c8d60ff9726962e9ff254de44edcaac34c86f8a99c3",
-    "lastmod": "2026-11-25"
+    "sha256": "0e52718be8f053977f79626086d20d32a9372c0bf23b652086b636ca25843a3a",
+    "lastmod": "2026-11-29"
   },
   "/use-cases/ai-tools-for-creators/": {
-    "sha256": "1f5c1ebd920e24a17552914ea53f52e9aa195d1237c7ca395c8a0c932d5718d6",
-    "lastmod": "2026-11-25"
+    "sha256": "1d3b32e05f079c6e953452f24acc57b290384b7570f099430811743f7d358607",
+    "lastmod": "2026-11-29"
   },
   "/use-cases/ai-tools-for-developers/": {
-    "sha256": "b7db5248b5ca7fdac7e8f3ebf9d9ee1a7d92081ba9544bc48931b284e2bfc1b3",
-    "lastmod": "2026-11-25"
+    "sha256": "8c2f7a9471d9dd49d6ebad8fb719af56d06a0c4294ce985714140e2330779b13",
+    "lastmod": "2026-11-29"
   },
   "/use-cases/ai-tools-for-business/": {
-    "sha256": "72d2b4b0f7bc00b7d367fb76d8d6ef41eb1e77778788ffecabaa9a1cb8026220",
-    "lastmod": "2026-11-25"
+    "sha256": "636110f71c1d2144cd3b236384336ee588439350f0d1f620d68bda6d84dc2940",
+    "lastmod": "2026-11-29"
   },
   "/compare/chatgpt-vs-gemini/": {
-    "sha256": "c368568eee530f397a7e7ed41de1e5331b4b5802c5e80c02469d7137cd2d1000",
-    "lastmod": "2026-11-25"
+    "sha256": "bc7ef69955a661f355663ae4c57da091fb109f2480df72e3ddd97edfbb81f5b0",
+    "lastmod": "2026-11-29"
   },
   "/compare/canva-vs-adobe/": {
-    "sha256": "db627fed859a5338bca5825a63e27bf4d6ded599638cb4e22c9f7fb7db79afeb",
-    "lastmod": "2026-11-25"
+    "sha256": "795ba2c80fd11ba5c92746ef4c89ffe724a34877ca828cc6ebb3409c6c25c0b5",
+    "lastmod": "2026-11-29"
   },
   "/compare/capcut-vs-canva/": {
-    "sha256": "48ca78703a2cf1885bcab5af2c30867c8d46c20bca0bb8eb63c852d89c9a052e",
-    "lastmod": "2026-11-25"
+    "sha256": "6763f36003e927a038b8295d2dff0e007e50e9507ff821b2e24d8ddab2f69ec2",
+    "lastmod": "2026-11-29"
   },
   "/alternatives/chatgpt/": {
-    "sha256": "101d86894bb457ec19732eaee1104eb10ddbbd3b72bfafa3b55ed260fa6554c9",
-    "lastmod": "2026-11-25"
+    "sha256": "a725c727bf87bbccc64674bec9cbafcc282babc3da4a644833b6b7e3f660e184",
+    "lastmod": "2026-11-29"
   },
   "/alternatives/canva/": {
-    "sha256": "f13f7ac506315b410c026db41add74a94468163906ea266ca0467524e9cf136f",
-    "lastmod": "2026-11-25"
+    "sha256": "c97c688f0397fd3c1b2e188a5bf790b398e98b30458543a0cb0fdcbb1f93f586",
+    "lastmod": "2026-11-29"
   },
   "/guides/choose-ai-subscription/": {
-    "sha256": "04df1a6f5c36e639acb256b403bb0e04643369802c84acdfa09e34935a407ccb",
-    "lastmod": "2026-11-25"
+    "sha256": "6d85c0e4cf63dc35bf958ef5e04cfd90874b47a24a4ad132c6648b225fb78199",
+    "lastmod": "2026-11-29"
   },
   "/guides/private-vs-shared-access/": {
-    "sha256": "669e240950387555338c292a57556ba24185b0c33638c6db2353db6dd23b2497",
-    "lastmod": "2026-11-21"
+    "sha256": "49d1603b8f4ea229097fa71ed924d2acf8984f6da07d9f5ea2422013c2e920f0",
+    "lastmod": "2026-11-29"
   },
   "/guides/catalog-methodology/": {
-    "sha256": "dd0a76404fba0effe8967a77e42b453070e69acdc2cac43550a304d250608295",
-    "lastmod": "2026-11-21"
+    "sha256": "d5ea2e1a1a86473503aee7aa7807753e4a8e2e83288902053e5f49d056732271",
+    "lastmod": "2026-11-29"
   },
   "/compare/chatgpt-vs-claude/": {
-    "sha256": "ccb073201b3ebea3bab931b7d97ab9edc75f2ca133baeda6072a7bf1bbb15d9f",
-    "lastmod": "2026-11-25"
+    "sha256": "1c38f24a1b5684a4a5edeecc4c3048e5ee36d404ef8388eb795f1751993b88fc",
+    "lastmod": "2026-11-29"
   },
   "/compare/claude-vs-gemini/": {
-    "sha256": "bfb1e9dc5920b48cd3a562327555be502bda50559341f43adff4987fb0f8cb3c",
-    "lastmod": "2026-11-25"
+    "sha256": "e99890fb8cfc551beabe78e32e2fb1f8829c04fa8a6ae9163fec680b8c66b028",
+    "lastmod": "2026-11-29"
   },
   "/compare/grammarly-vs-quillbot-vs-wordai/": {
-    "sha256": "5e48c5f8e12801d9e27df50410b5475cee687c1f3bf08521b4608cf90fece869",
-    "lastmod": "2026-11-21"
+    "sha256": "a3289f242d9cb80d6406c8bc532c37d4ffa3d9cddf794dd065575bd9b672fb62",
+    "lastmod": "2026-11-29"
   },
   "/compare/capcut-vs-runway/": {
-    "sha256": "45786b1457662482209459f5bc7591290dc9184b4e7e49018c68d37744465639",
-    "lastmod": "2026-11-21"
+    "sha256": "89a5ef197fe4e9cbd04dbaee68e3c78681f877e1c2a8cd16f7abf5f759307095",
+    "lastmod": "2026-11-29"
   },
   "/compare/elevenlabs-vs-playht/": {
-    "sha256": "7d3ed0552a403350522845ca1b5b8b13ce02a5d7de426075019357f4ac929f6e",
-    "lastmod": "2026-11-25"
+    "sha256": "e509585232a7c837d125192275fbbac7f3199f568775b0fffe28d0a9020daf7f",
+    "lastmod": "2026-11-29"
   },
   "/compare/helium10-vs-semrush-vs-vidiq/": {
-    "sha256": "0ab64e9d38bbda9674af732117acfd8ba14d4f223f20cfb1b827fe3a38568d74",
-    "lastmod": "2026-11-21"
+    "sha256": "c99d1b095b0083839f5cbe7ef1513504cb3945ed896f2fd53b9407b0b1f2e405",
+    "lastmod": "2026-11-29"
   },
   "/compare/replit-vs-lovable/": {
-    "sha256": "8232ef9cb856f5454c1fbc30d7553d1b759e4c6250b45439aa24f51217ba9eab",
-    "lastmod": "2026-11-21"
+    "sha256": "115deca671a3cac87d18d220849616cb9115acb596a490ddbaba39b8cb5ae664",
+    "lastmod": "2026-11-29"
   },
   "/compare/leonardo-vs-midjourney/": {
-    "sha256": "9afc13adb00539836646eeede4d16ced5c3f58d792d230380972d44538811876",
-    "lastmod": "2026-11-21"
+    "sha256": "52783d2cc7a0db63fce3a3b71d3de308dc464d369368f7648c3989dfc2e79187",
+    "lastmod": "2026-11-29"
   },
   "/compare/lovable-vs-bolt-new-pakistan/": {
-    "sha256": "1c4bf0ac5fda569ac2c3b020fb795b040cdffea412a9c92b1e7462a0b5c203ac",
-    "lastmod": "2026-11-21"
+    "sha256": "774f4b62c27bed91c0952442863b72a1358c74a0e5d1b1a3b19e9f205bc7a51c",
+    "lastmod": "2026-11-29"
   },
   "/guides/buy-ai-tools-without-credit-card-pakistan/": {
-    "sha256": "edd50bb227dbe6752310109fbdbf3cb98a1dcd7ec1761b588e04c14bffeaffa8",
-    "lastmod": "2026-11-25"
+    "sha256": "2968c4c5e3f48567bf1cd3cd812dac248dd1ba6b0aef926e1b94f21bcc37235b",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-phone-agents-whatsapp-bots-pakistan/": {
-    "sha256": "81660478afd364bef589b3b5b8cbe5b90817683a7cab1775f681e68fce0fc1e9",
-    "lastmod": "2026-11-25"
+    "sha256": "b9c3dabc201d8b5f9ea408dffb71ce6686b30ba18bc651845c6a509903a70a59",
+    "lastmod": "2026-11-29"
   },
   "/blog/free-ai-tools-pakistan/": {
-    "sha256": "539b088a55f074cdcadffce94215c954c32e35fd1cdd87b4ff47070fcb062ac3",
-    "lastmod": "2026-11-21"
+    "sha256": "a132f9e23ec2645a9ffff1881ae2a1ca7c06bff5e576c7f6b2cb72dd3f0eb42c",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-tools-for-pakistani-freelancers/": {
-    "sha256": "37f32b3fbf5970db5e46d3e71299833d2c65cde01e6810a06c62533661be44ce",
-    "lastmod": "2026-11-21"
+    "sha256": "072d24622715658facc1332198565b741b055266933f7f8dba079c24354023de",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-tools-for-teachers-pakistan/": {
-    "sha256": "9a5bb032f962706cd9a385145d76639d5670cae189448ab8f397a8fc54f5a4d1",
-    "lastmod": "2026-11-25"
+    "sha256": "0f9f0a3a6859002d31d839d452e40b9f364bd2e651712f6d8db2e6a04012a79e",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-tools-for-content-creators-pakistan/": {
-    "sha256": "300e2d4af72d91a73717b12c945a8cb86c7fc4e68ca6313b68c8ebea9361ba2b",
-    "lastmod": "2026-11-25"
+    "sha256": "474fdbb7045d7c1714b628c88cdef7c6fe15ce4635ebbd6e50141a9f00999d12",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-subscription-vs-api-credits-pakistan/": {
-    "sha256": "d27031de63de1f7762389bc60c495756ea8ecb79915250e2948a7bc4aaae0768",
-    "lastmod": "2026-11-25"
+    "sha256": "e427c8b4a8f698616fb76d83381ee9545ac89f429f5c1a4acf861a5fcd239924",
+    "lastmod": "2026-11-29"
   },
   "/blog/how-to-pay-for-chatgpt-plus-pakistan/": {
-    "sha256": "e57e7ee39c0a12fb51ee3bae9e8af19637512a09ad3fbb146870ab6b9033d487",
-    "lastmod": "2026-11-25"
+    "sha256": "ee6a1a9faab23988f59f65cd88d7bcebfdc6eb7078b1b023bac7cbb0f8bca635",
+    "lastmod": "2026-11-29"
   },
   "/blog/jazzcash-easypaisa-ai-tools-pakistan/": {
-    "sha256": "879fe6d479963cd3c58c3ae957e7ea3935a6308a817f52e0c786be1990810abd",
-    "lastmod": "2026-11-25"
+    "sha256": "f0cc3dfeb78258b8e58fec9c72e4e883154e561dff7fd82fc7f33973cace86dc",
+    "lastmod": "2026-11-29"
   },
   "/blog/avoiding-account-bans-shared-ai-tools-pakistan/": {
-    "sha256": "c7d74d4b2d21af95c3dfa7eb62d392a68805343e8674dadac83bb5e9e281fc3b",
-    "lastmod": "2026-11-25"
+    "sha256": "c37959643fe249849cbf70ec423bd72a80d4dfbbcaa4f9b1c5135f95047282db",
+    "lastmod": "2026-11-29"
   },
   "/blog/chatgpt-plus-vs-gemini-pro-pakistan/": {
-    "sha256": "93b669a66edc24b0c7202479161cc410bd4b6ea12b03da9139e982257cc1c561",
-    "lastmod": "2026-11-26"
+    "sha256": "9c0bbdc238a5779239cf77fbf776c920ae4cf1b10206ef2d55f5ac3691172afc",
+    "lastmod": "2026-11-29"
   },
   "/blog/cheap-ai-subscriptions-pakistan/": {
-    "sha256": "dcfd38932ffa7b02bbc2e61f01cefe96879e0cf8542ae0c70ac0c0ec8b69d3e0",
-    "lastmod": "2026-11-25"
+    "sha256": "4027b5a2ed41c24674b63702ca3b2fdd5a733d90e3ed82bfd719c204579887f7",
+    "lastmod": "2026-11-29"
   },
   "/blog/how-to-earn-money-with-ai-pakistan/": {
-    "sha256": "0f1fb190fe76dc05c5d4f99b961f023ed2148c9850e0e973cfe5a27ce275881b",
-    "lastmod": "2026-11-25"
+    "sha256": "6b5e9026059ba37fa920de34b831193c38b47f77839af77705d089863467c8f9",
+    "lastmod": "2026-11-29"
   },
   "/blog/where-to-buy-ai-tools-pakistan/": {
-    "sha256": "39ab5c028b06823dfb40930e4aeb84b51e6249787bc0f3ab1017b07842b91644",
-    "lastmod": "2026-11-25"
+    "sha256": "b7b440f17ffbf59abc824fc9081273256b9ebaeb11100ff799204311867ea0c8",
+    "lastmod": "2026-11-29"
   },
   "/blog/best-ai-image-generators-pakistan/": {
-    "sha256": "f86c0279160cbe2bd8704c26a4c11cd80c323ee16276f7e4b3ac039f12412e48",
-    "lastmod": "2026-11-25"
+    "sha256": "988e12d9f64540352e6868594d3d697040722b678f6384a5059f5b08911d92ee",
+    "lastmod": "2026-11-29"
   },
   "/blog/best-ai-video-generators-pakistan/": {
-    "sha256": "e3bc1c32befc0dd0a7209869b8b829f9b4c32dfced2a5b9f1d798a4dfe17efb9",
-    "lastmod": "2026-11-25"
+    "sha256": "472c3b0af8d0d1b58a0f2b068d02ff377376c1a34de8c301bcbe58445327c0f2",
+    "lastmod": "2026-11-29"
   },
   "/blog/cursor-vs-copilot-pakistan/": {
-    "sha256": "34a729a4771c506f4d4bd8f9ae45a0abc58bd9b0f06509ac060a0dcee649dc3d",
-    "lastmod": "2026-11-25"
+    "sha256": "4a59e96318710813e4fca452051553c2a35e66825a637ad50f4abb6de7d33cc3",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-tools-for-pakistani-students-research-thesis/": {
-    "sha256": "8381b58567244d91e0f50bca9993b9bc099d2f4fb6b20e5c8ee28f9367ea8efd",
-    "lastmod": "2026-11-25"
+    "sha256": "6fa617ce43b05abb0df9221d956e33bae39494899ebfa029ed71fc3f9cba0cdf",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-agency-automation-pakistan-n8n-make/": {
-    "sha256": "05f02faceb2437cfbb778aa9c13bdb2164ceaa53cfc5433dcc25b1c13a6cb4fd",
-    "lastmod": "2026-11-25"
+    "sha256": "2b46be718b7e91d723bc66c3c170e8160b385b5e4d191067d7b85423de9dcd7d",
+    "lastmod": "2026-11-29"
   },
   "/blog/canva-pro-vs-adobe-creative-cloud-pakistan-freelancers/": {
-    "sha256": "2e2c720fc02996a013901234f4019488978efd9e9528d12b920f9b142caa3520",
-    "lastmod": "2026-11-25"
+    "sha256": "9ac4fa64fd5fd8bbd4b9e7e8573bada41db5e5675b2baf08092bf86caf545b1d",
+    "lastmod": "2026-11-29"
   },
   "/blog/faceless-youtube-automation-ai-tools-pakistan/": {
-    "sha256": "f24e95e16377e315ef73df0c3927be87a28302eee215d595cce178d62368b84f",
-    "lastmod": "2026-11-25"
+    "sha256": "ed3a8f948de122e45e3fd4f65b7c9f9a9ee2bd6ec32ebb4ac5fec76e31478cdc",
+    "lastmod": "2026-11-29"
   },
   "/blog/ai-subscription-prices-pakistan/": {
-    "sha256": "08f34946ed831c455ae9c6e8f68e2107ecb68ce8a35ae3057ec1712f341c437b",
-    "lastmod": "2026-11-26"
+    "sha256": "dc96b57f657f6236b43c38f30d0e2d3fd43a7a9b2c477c54abde8a8295cd26b4",
+    "lastmod": "2026-11-29"
   },
   "/blog/best-ai-tools-for-students-pakistan/": {
-    "sha256": "d40462e3bdb005077b9695a321f1c51aac26a73910aa6982e2e481752e9103ed",
-    "lastmod": "2026-11-25"
+    "sha256": "3dac4425aba7ae1d9b8631aebdec675fc2ff5b192755b88b6f4ae3c9ed6dbcf0",
+    "lastmod": "2026-11-29"
   },
   "/blog/cheap-ai-tools-for-students-pakistan/": {
-    "sha256": "fceb829cbac5e92361cbad5b4317b607715cd6420d604fee785c9f5efc6a5f78",
-    "lastmod": "2026-11-26"
+    "sha256": "aa64b93321557c06f440b53e0555c8cc6541ad386b1f1f2c8cb92bfd9478d46d",
+    "lastmod": "2026-11-29"
   },
   "/blog/deepseek-vs-chatgpt-plus-pakistan/": {
-    "sha256": "b7985a1e6916d677a7a7e343e0f98fe347df81a7ba9cd6b1788ae89ebba82b19",
-    "lastmod": "2026-11-25"
+    "sha256": "6f485469eae8fe900a15451360557a0480c28cfc5f2d2a8e29258b548548c42b",
+    "lastmod": "2026-11-29"
   },
   "/blog/claude-pro-price-in-pakistan/": {
-    "sha256": "681ed4256b88d84cc624e29378efaa70a600e38fdad60fdc5beea6c5813142bb",
-    "lastmod": "2026-11-25"
+    "sha256": "08da0f49243d398c988bc72bb6fb9e9792308b4bf8b7375f6e238691a60f8608",
+    "lastmod": "2026-11-29"
   },
   "/blog/cursor-ai-pro-price-pakistan/": {
-    "sha256": "2374909d7c12c683fa76addb75b2e8598802b2552b6b596c234ea1efa1a3b559",
-    "lastmod": "2026-11-25"
+    "sha256": "772bbba5fd828bf60b61e6d5b9315558766133ab50165ccd67e11831b0da9ba8",
+    "lastmod": "2026-11-29"
   },
   "/blog/black-friday-ai-tools-deals-pakistan/": {
-    "sha256": "611c3f8ff26259f07fe27fae3b7329b87ea82f151376fdc6726e99e9699347c1",
-    "lastmod": "2026-11-26"
+    "sha256": "6853f77e7903e364f939ae11440e0889976177e26b08898ad42f109b38c4c72c",
+    "lastmod": "2026-11-29"
   },
   "/blog/elevenlabs-price-in-pakistan/": {
-    "sha256": "397398f48e1407b59e7951ca23b314eface70b28f97e9abedc3d0c8579956dec",
-    "lastmod": "2026-11-25"
+    "sha256": "a6e7a30930ba738e5c1aadc5409c8d30eafd25e09bbf7957f9ca88c485069bf4",
+    "lastmod": "2026-11-29"
   },
   "/blog/google-ai-plus-free-pakistani-students/": {
-    "sha256": "3112edcb04c9e276f07338b1f9a5b47395c91760cd0c1a993a66375ea7f47075",
-    "lastmod": "2026-11-26"
+    "sha256": "bc35cc8390f28e22796d59c719c924d288c2c31c1c1c3eacea7ad745789ac917",
+    "lastmod": "2026-11-29"
   },
   "/blog/chatgpt-plus-price-in-pakistan/": {
-    "sha256": "da020c8c1c3b84a3247a643a70c6e668e7863fe4084c598243631e0b7680a977",
-    "lastmod": "2026-11-25"
+    "sha256": "219170d824ff4596c98554c5a16872c1da89f951363eb39db18baa4ac27f7e06",
+    "lastmod": "2026-11-29"
   },
   "/blog/canva-pro-price-in-pakistan/": {
-    "sha256": "67ee93fc1c3a6ed147a1a825d263b931aadadb143b15ff50eceef18f8dd13e19",
-    "lastmod": "2026-11-25"
+    "sha256": "ccfec52abc4df9561d517c2998671203e4622a271400fc868fca6ab056f398b6",
+    "lastmod": "2026-11-29"
   },
   "/blog/runway-ai-subscription-pakistan/": {
-    "sha256": "6dd3b1a6f914fa24c711f9f315ef7c7042264da4ceaab943a449bab98016a3c3",
-    "lastmod": "2026-11-25"
+    "sha256": "7df6b181465e31c5e35fe1abb2c53cc0594b145733f14b9778cff11bb06bbed1",
+    "lastmod": "2026-11-29"
+  },
+  "/blog/github-copilot-price-in-pakistan/": {
+    "sha256": "9988381c6f77ef28cf438775115a594e33b6294a31b96f5f99ab2a2bfcd160fb",
+    "lastmod": "2026-11-29"
+  },
+  "/blog/grammarly-premium-price-in-pakistan/": {
+    "sha256": "89224455bc8b63fcc7e44fa2fc2e396bab5414659aae24dcebfadc234b940ee6",
+    "lastmod": "2026-11-29"
+  },
+  "/blog/quillbot-premium-price-in-pakistan/": {
+    "sha256": "d34a20c591041a635b3c04df32794eb912bab31032be52ab91319ad51253c143",
+    "lastmod": "2026-11-29"
   },
   "/buy-ai-tools-in-pakistan/": {
-    "sha256": "b32fd785298afe2da032c3b5589a0772fc0dc6c143982f647dd89a18affc90be",
-    "lastmod": "2026-11-26"
+    "sha256": "d2250935e0e75cd87c64005989581cfcda4784c4b113bc08887c702dcd10b7c8",
+    "lastmod": "2026-11-29"
   },
   "/how-to-buy-chatgpt-plus-in-pakistan/": {
-    "sha256": "4ece0b59c96458252c01a8491050a4f576ba3e1e731b6bcb71add1cf308f574f",
-    "lastmod": "2026-11-25"
+    "sha256": "51e3483751c56efaeb393af26cee84ed7efc3bb1add29b08dccb51104223f6d2",
+    "lastmod": "2026-11-29"
   },
   "/best-ai-tools-for-students-pakistan/": {
-    "sha256": "29c1cefb6d0e62533ed3ae0cb54d9e802f5cb38f046a3239ea5e4edf2dcbfb35",
-    "lastmod": "2026-11-25"
+    "sha256": "ce448319c664516a4b05786046eac6aacf047655770ef23f86e4f8b88137373f",
+    "lastmod": "2026-11-29"
   },
   "/ai-video-editing-tools-pakistan/": {
-    "sha256": "8ac63bfcd9e6a2bb035cd0db99931da0300543f165bf7d6f05f2ea5e7764768e",
-    "lastmod": "2026-11-21"
+    "sha256": "a3ebf40ff55b8f4e042ea6e3171a87bbaf012ff6889551ea26be2eb94798fa27",
+    "lastmod": "2026-11-29"
   },
   "/ai-image-generator-subscriptions-pakistan/": {
-    "sha256": "aceff96a53d934ecc93dd7e566cf7cda6d209d7ecbd93c8d9c2a76bcf41a8d99",
-    "lastmod": "2026-11-25"
+    "sha256": "13a3e73da5bc0904f60f16821261e14cb6a32fc84f286d5c232407822691419e",
+    "lastmod": "2026-11-29"
   },
   "/products/": {
-    "sha256": "0439345f76d3aece248c415333fda6a7d885ce4a74f1223860db19c58d42b0f6",
-    "lastmod": "2026-11-25"
+    "sha256": "42846dad9dab287b99365d25b5fba5325bb51197cd5b337fcab85e48ec53b7b2",
+    "lastmod": "2026-11-29"
   },
   "/categories/": {
-    "sha256": "66e4d9ba23b80f07361fddb58fb1562194c6a0185a1e33a21134e985e3eceb47",
-    "lastmod": "2026-11-21"
+    "sha256": "d56c4309d886f486d59fb007c02fd2f719ef610e00aec7a549b5eba372d89854",
+    "lastmod": "2026-11-29"
   },
   "/use-cases/": {
-    "sha256": "678434efcbda2fc624597bc5a9ab3fc33dec4f7366865f1850217c4cb8f795e9",
-    "lastmod": "2026-11-21"
+    "sha256": "44db5048c1fbeaeef14f780b949aaa8b82bdf12e078ff5b3f37b353e7a6d5a1d",
+    "lastmod": "2026-11-29"
   },
   "/compare/": {
-    "sha256": "f0242aa4d5dacdabfc6fe05206a38ab5fbd0805fea43d61134c2a9c58f28d993",
-    "lastmod": "2026-11-21"
+    "sha256": "31e1231a8c9e64aa7cab0538e710a904deb68d0b61d73836f25e8e7d80da7b60",
+    "lastmod": "2026-11-29"
   },
   "/alternatives/": {
-    "sha256": "0e122470ab6049ad14aa992a405e3eaa359f68d816ec7c4c9e1b63a9f3f7a3c4",
-    "lastmod": "2026-11-21"
+    "sha256": "7e8bc008e0e81893b39747b9266d4ec191a00acce7b7f42e9b822dd1f4203e5c",
+    "lastmod": "2026-11-29"
   },
   "/guides/": {
-    "sha256": "3b297b8b61dd79f4f984c9745fae27ccbb3dd7535513d5ad35f953a4e226c439",
-    "lastmod": "2026-11-26"
+    "sha256": "34fe8521a25ddddad5aa1568db2c02ef3b45b01a9c69baa264194eeb55872623",
+    "lastmod": "2026-11-29"
   },
   "/pricing/": {
-    "sha256": "42198cb7ddeda8a800c20d5f5178c6e0a6b6b8ef94908fab9de135953a34c278",
-    "lastmod": "2026-11-25"
+    "sha256": "0243a0deac78035dd0fb47cb8fd9a20987cca964f1b167f945290617b38f7e9b",
+    "lastmod": "2026-11-29"
   },
   "/blog/": {
-    "sha256": "41b3324f9dd3576c046bf4ae49cdaf8d5951f6540f1d106e556411482b975b8b",
-    "lastmod": "2026-11-25"
+    "sha256": "7fd4163dff7bb24860a06ec7b990dc4519d511dc9b69ee9ed699c5c4bcf95bc9",
+    "lastmod": "2026-11-29"
   }
 }
