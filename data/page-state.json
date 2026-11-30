@@ -1,6 +1,6 @@
 {
   "/": {
-    "sha256": "7f89489065abe9c7363486c7f7ebabfdfeb3688e3369a92045f1a057538f8c17",
+    "sha256": "437a6cf99d85ee3f7bb8457b13d2fe67c23f05e7fe459c4cdec4ee4c9dae4671",
     "lastmod": "2026-11-30"
   },
   "/products/chatgpt-plus/": {
@@ -88,11 +88,11 @@
     "lastmod": "2026-11-30"
   },
   "/products/github-copilot/": {
-    "sha256": "4e7fd70ef37a3e4ba1b5f1d29a89203467138bee1b3cca46d735d5d484d9d6b7",
+    "sha256": "1a4e94fdfc83c92e6cf421f6529cd5b4ace455f3d3282612483e515d0126d9f5",
     "lastmod": "2026-11-30"
   },
   "/products/claude-pro/": {
-    "sha256": "7558236f89339f584a1c44fa5c6f4838d9a1dd8ac7bbdd0dfd36bb2dc8cba7cf",
+    "sha256": "dd6920399d34a23983087a1ea5f04acedfafec501f65a8a5a1f584dc4c1e3cfd",
     "lastmod": "2026-11-30"
   },
   "/products/deepseek-unlimited/": {
@@ -376,7 +376,7 @@
     "lastmod": "2026-11-30"
   },
   "/blog/claude-pro-price-in-pakistan/": {
-    "sha256": "b5b88d9f142c63ed47d891fea4cc97c09df20fbafe706a6d00fb0406aa670502",
+    "sha256": "2113c7aadf97c8fb4ac4753e28c3fb6bcf86f9c7306a1be9516137c5eece3def",
     "lastmod": "2026-11-30"
   },
   "/blog/cursor-ai-pro-price-pakistan/": {
@@ -472,7 +472,7 @@
     "lastmod": "2026-11-30"
   },
   "/blog/": {
-    "sha256": "4b4508edbab13ae95ae758223282ed9e71e463d2ef80437ce93ef6709399109b",
+    "sha256": "9775bca60b8b1e21650885bbfc451cc4e188fc921a036937677d058e57d9c8b6",
     "lastmod": "2026-11-30"
   }
 }
