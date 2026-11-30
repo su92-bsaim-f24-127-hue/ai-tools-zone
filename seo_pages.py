@@ -568,9 +568,9 @@ def build_pages(products, origin, shell, write):
         selected = [by_id[id] for id in guide.get('products', []) if id in by_id]
         content = '<p class="direct-answer">' + e(guide['summary']) + '</p>'
         separator = chr(183)
-        date_line = 'Published <time datetime="' + e(guide['datePublished']) + '">November 15, 2026</time>'
+        date_line = 'Published <time datetime="' + e(guide['datePublished']) + '">' + e(datetime.strptime(guide['datePublished'], '%Y-%m-%d').strftime('%B %d, %Y')) + '</time>'
         if guide.get('dateModified'):
-            date_line += ' ' + separator + ' Updated <time datetime="' + e(guide['dateModified']) + '">November 15, 2026</time>'
+            date_line += ' ' + separator + ' Updated <time datetime="' + e(guide['dateModified']) + '">' + e(datetime.strptime(guide['dateModified'], '%Y-%m-%d').strftime('%B %d, %Y')) + '</time>'
         content += '<p class="article-date">' + date_line + ' ' + separator + ' Buyer Guide</p>'
         if selected:
             content += '<section class="content-block"><h2>Featured plans &amp; PKR prices</h2>' + plan_table(selected, 'Pakistani plans &amp; pricing') + disclaimer + '</section>'
