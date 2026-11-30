@@ -1310,7 +1310,7 @@
       "type": "compare",
       "title": "ElevenLabs vs PlayHT: test voice tools for your project",
       "description": "Compare voice-generation services using the same Urdu and English script, usage estimate and consent checklist. Verify current credits and commercial rights with vendors.",
-      "answer": "Compare ElevenLabs and PlayHT with the same script and target audience. Test pronunciation, editability, usage limits and rights rather than assuming a voice model handles Urdu, names or commercial use the same way.",
+      "answer": "PlayHT has been discontinued, so this comparison is now historical. Meta acquired PlayAI in July 2025 and the PlayHT service was shut down; you can no longer sign up or generate new audio with it. ElevenLabs is the live option of the two — compare its current plans, credits and rights before you buy.",
       "products": [
         "elevenlabs"
       ],
@@ -1324,10 +1324,14 @@
         {
           "name": "PlayHT",
           "officialUrl": "https://play.ht/",
-          "test": "Run the identical script and target voice; check pronunciation, export format, monthly limits and commercial-use terms."
+          "test": "Discontinued — no sign-up. PlayHT has shut down, so this test can no longer be run; the notes are kept for readers comparing older reviews."
         }
       ],
       "sections": [
+        [
+          "PlayHT is discontinued",
+          "PlayHT is no longer available: Meta acquired PlayAI in July 2025 and the PlayHT service was shut down, so there is no sign-up, pricing or new audio generation. We keep this page as a historical comparison because older reviews still cite it. If you need AI voice generation today, the working option is ElevenLabs — see our [ElevenLabs price in Pakistan](/blog/elevenlabs-price-in-pakistan/) guide for the local PKR price, plan limits and how ordering works."
+        ],
         [
           "Test the language you will actually publish",
           "Prepare a short script containing local names, numbers and the Urdu or English phrasing your audience uses. Listen for pronunciation, pacing and emphasis, then check whether the provider lets you correct mistakes without rebuilding the whole clip. Do not assume a language label guarantees your preferred accent."
@@ -1344,7 +1348,7 @@
       "faq": [
         [
           "Which one sounds better in Urdu?",
-          "We have not run a controlled voice test. Compare both with your own permitted script, listener and publication context."
+          "We have not run a controlled voice test, and PlayHT is now discontinued, so the comparison can no longer be run. Test ElevenLabs with your own permitted script, listener and publication context before you commit."
         ],
         [
           "Does the ElevenLabs offer include API usage?",
