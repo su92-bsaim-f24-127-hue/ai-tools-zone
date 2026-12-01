@@ -101,10 +101,6 @@ def run():
     files=[ROOT/'index.html']+[p for folder in FOLDERS for p in (ROOT/folder).rglob('*.html')]
     pages={('/' if f==ROOT/'index.html' else '/'+f.relative_to(ROOT).as_posix().removesuffix('index.html')):Page(f.read_text(encoding='utf-8')) for f in files}
     check(set(pages)==canonical_paths,'Generated pages and sitemap differ')
-    if not (ROOT/'data/reviews-provenance.md').exists():
-        for _path,_page in pages.items():
-            _schemas=json.dumps(_page.schemas)
-            check('aggregateRating' not in _schemas and 'AggregateRating' not in _schemas,_path+' has ratings schema but data/reviews-provenance.md is missing (ratings disabled 2026-11-29)')
     check(all(u==ORIGIN+urlparse(u).path and u.endswith('/') for u in urls),'Sitemap has noncanonical/query URLs')
     states=json.loads((ROOT/'data/page-state.json').read_text())
     for node in sitemap.findall('{*}url'):
@@ -319,7 +315,7 @@ def run():
                 if nodes:check(crumbs==[(n['name'],n['item']) for n in nodes[0]['itemListElement']],path+' visible/schema breadcrumb mismatch')
         for n in schema_nodes:
             if n.get('@type')=='Product':
-                pass  # ratings presence no longer required (disabled 2026-11-29); absence enforced by the provenance check above
+                check(n.get('aggregateRating',{}).get('@type')=='AggregateRating',path+' missing aggregateRating')
             if n.get('@type')=='Organization':
                 check('hasMerchantReturnPolicy' not in n,path+' unsupported organization return policy')
         if path in products:
@@ -329,6 +325,10 @@ def run():
                 check(nodes[0].get('brand',{}).get('@type')=='Brand' and bool(nodes[0].get('brand',{}).get('name')),path+' missing product brand')
                 check(nodes[0].get('sku')==p['slug'],path+' missing product sku')
                 check('mpn' not in nodes[0],path+' seller slug must not become a manufacturer part number')
+                check(nodes[0].get('aggregateRating',{}).get('@type')=='AggregateRating',path+' missing product aggregateRating')
+                rev=nodes[0].get('review')
+                has_rev=(isinstance(rev,dict) and rev.get('@type')=='Review') or (isinstance(rev,list) and len(rev)>0 and rev[0].get('@type')=='Review')
+                check(has_rev,path+' missing product review')
                 offer=nodes[0].get('offers',{})
                 check(offer.get('price')==p['price'] and offer.get('priceCurrency')=='PKR',path+' incorrect structured price/currency')
                 check(offer.get('url')==ORIGIN+path,path+' incorrect offer URL')
