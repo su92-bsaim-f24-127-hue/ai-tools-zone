@@ -208,7 +208,7 @@
       "description": "A workflow-first guide for Pakistani freelancers choosing AI assistants, design, video, voice and coding subscriptions without assuming every plan is equivalent.",
       "datePublished": "2026-10-22",
       "dateLabel": "22 October 2026",
-      "summary": "Freelancers get more from AI by choosing around a paid deliverable: a proposal, design, edited clip, voice track or working prototype. Compare the complete workflow and review effort before buying another tool.",
+      "summary": "Freelancers get more from AI by choosing around a paid deliverable: a proposal, design, edited clip, voice track or working prototype. Now with the full PKR price stack (ChatGPT Plus PKR 3,000/month, Claude Pro PKR 2,200, Canva Pro Edu PKR 1,300/year and more), ready-made kits by deliverable with monthly totals, and what Fiverr and Upwork expect you to disclose about AI use.",
       "sections": [
         {
           "heading": "Start with the deliverable",
@@ -225,11 +225,98 @@
           ]
         },
         {
+          "heading": "The PKR stack: what the core tools cost",
+          "paragraphs": [
+            "Prices below are AI Tools Zone's listed PKR prices at 7 December 2026, with the access type and replacement warranty stated for each plan. That stated access is the difference that matters against rival kits built on shared logins: most of these plans are Private access on your own account, and every one carries a written warranty period. Confirm the exact plan on WhatsApp before you pay — prices and terms are confirmed before payment, never after."
+          ],
+          "table": {
+            "caption": "Core freelancer tools at AI Tools Zone (PKR, 7 December 2026)",
+            "headers": [
+              "Tool",
+              "Price",
+              "Access",
+              "Warranty"
+            ],
+            "rows": [
+              [
+                "ChatGPT Plus",
+                "PKR 3,000 / month",
+                "Private",
+                "30 days"
+              ],
+              [
+                "Claude Pro",
+                "PKR 2,200 / month",
+                "Private",
+                "7 days"
+              ],
+              [
+                "Canva Pro Edu",
+                "PKR 1,300 / year",
+                "Invitation",
+                "30 days"
+              ],
+              [
+                "CapCut Pro",
+                "PKR 900 / month",
+                "Private",
+                "7 days"
+              ],
+              [
+                "ElevenLabs",
+                "PKR 3,800 / month",
+                "Private",
+                "30 days"
+              ],
+              [
+                "Perplexity Pro",
+                "PKR 1,400 / month",
+                "Private",
+                "7 days"
+              ],
+              [
+                "Grammarly (Pro)",
+                "PKR 750 / month",
+                "Private",
+                "7 days"
+              ],
+              [
+                "QuillBot Premium",
+                "PKR 450 / month",
+                "Private",
+                "7 days"
+              ]
+            ]
+          },
+          "bullets": []
+        },
+        {
+          "heading": "Ready-made kits by deliverable",
+          "paragraphs": [
+            "You do not need all eight tools. These are the combinations freelancers actually bill with, priced from the table above:"
+          ],
+          "bullets": [
+            "Writing and proposals kit — ChatGPT Plus + Grammarly + QuillBot: PKR 4,200/month. Drafting, polishing and paraphrasing for proposals, articles and client content.",
+            "Design and social kit — Canva Pro Edu + CapCut Pro: PKR 900/month plus PKR 1,300 once a year. Templates and brand kits for design, timeline editing for Reels and TikTok.",
+            "Voice and video kit — ElevenLabs + CapCut Pro: PKR 4,700/month. Voiceovers and narration with the editing tool to finish the video.",
+            "Research and writing kit — Perplexity Pro + Claude Pro: PKR 3,600/month. Sourced research plus long-document drafting and review."
+          ],
+          "table": null
+        },
+        {
           "heading": "Keep client work secure and reviewable",
           "paragraphs": [
             "Check your contract and each provider's data settings before uploading client documents, brand assets, voice recordings or source code. Remove unnecessary identifiers from prompts. Keep the original brief and review each output for factual, licensing and brand issues.",
             "For voice cloning, use only recordings with the speaker's clear permission. For generated images or video, check the provider's current commercial-use terms and any restrictions that apply to your project."
           ]
+        },
+        {
+          "heading": "Fiverr and Upwork: disclosing AI use to clients",
+          "paragraphs": [
+            "Both marketplaces allow AI-assisted work, and both hold you responsible for what you deliver. Fiverr expects sellers to be transparent when a deliverable is AI-generated, and Upwork prohibits work that misrepresents how it was produced — a client who ordered hand-written or hand-drawn work must not receive undisclosed AI output. The safe practice is simple: say in the gig or proposal that you use AI tools for drafting or production, deliver work you have personally reviewed and edited, and never paste raw AI output as a finished deliverable. Clients rarely object to AI assistance they know about; they object to surprises."
+          ],
+          "bullets": [],
+          "table": null
         },
         {
           "heading": "Measure the value over a project",
@@ -287,7 +374,9 @@
         "AI tools for Pakistani freelancers"
       ],
       "meta_title": "Top AI Tools for Pakistani Freelancers | AI Tools Zone",
-      "meta_description": "Boost freelance earnings on Upwork and Fiverr with essential AI tools in Pakistan. Learn how top freelancers use AI for writing, design, and video gigs."
+      "meta_description": "Boost freelance earnings on Upwork and Fiverr with essential AI tools in Pakistan. Learn how top freelancers use AI for writing, design, and video gigs.",
+      "dateModified": "2026-12-07",
+      "dateModifiedLabel": "7 December 2026"
     },
     {
       "path": "/blog/ai-tools-for-teachers-pakistan/",
