@@ -694,7 +694,7 @@
       "description": "Compare AI image generator subscriptions in Pakistan. Explore Leonardo AI, Canva Pro, and Midjourney with listed PKR prices, commercial rights, and access details.",
       "summary": "Top subscriptions include Leonardo AI Essential (PKR 1,900 for 8,500 Credits), Canva Pro Edu (PKR 1,300 for 1 Year) for all-in-one marketing graphics, and Adobe Creative Cloud with Firefly Generative Fill (PKR 1,700 for 2 Months).",
       "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-07",
       "products": [
         "leonardo",
         "canva",
@@ -737,7 +737,7 @@
               ],
               [
                 "Adobe Creative Cloud",
-                "Photoshop Generative Fill, Firefly v3, text-to-vector in Illustrator",
+                "Photoshop Generative Fill, Firefly Image Model 5, text-to-vector in Illustrator",
                 "PKR 1,700 / 2 Months",
                 "Full commercial indemnity · High-end agency art directors, vector design"
               ]
@@ -749,7 +749,7 @@
           "paragraphs": [
             "Leonardo AI Essential: Provides 8,500 monthly fast tokens (generating up to 4,250 standard images or over 1,000 ultra-HD Alchemy visuals). Features dedicated inpainting and outpainting canvases, fine-tuned custom models, and full commercial licensing rights.",
             "Canva Pro Edu: Ideal for digital marketers who need generated visuals placed inside an editable layout canvas with typography, icons, and brand colors. Includes Magic Expand and instant background removal. See our [Canva Pro price in Pakistan](/blog/canva-pro-price-in-pakistan/) guide for how the local PKR price compares with paying Canva directly.",
-            "Adobe Creative Cloud (Firefly v3): Industry-standard generative AI directly embedded into Photoshop and Illustrator. Enables seamless Generative Fill, object replacement, and editable vector generation with full commercial indemnity."
+            "Adobe Creative Cloud (Firefly Image Model 5): Industry-standard generative AI directly embedded into Photoshop and Illustrator. Enables seamless Generative Fill, object replacement, and editable vector generation with full commercial indemnity."
           ]
         },
         {
@@ -799,7 +799,7 @@
         "/compare/leonardo-vs-midjourney/",
         "/blog/best-ai-image-generators-pakistan/"
       ],
-      "meta_title": "AI Image Tools in Pakistan (PKR 900+) | AI Tools Zone",
+      "meta_title": "AI Image Tools in Pakistan (PKR 1,300+) | AI Tools Zone",
       "meta_description": "Compare AI image generator subscriptions in Pakistan. Explore Leonardo AI, Canva Pro, and Midjourney with PKR prices and commercial rights."
     }
   ]
