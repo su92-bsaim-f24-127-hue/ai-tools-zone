@@ -1,8 +1,9 @@
 """AI Tools Zone SEO Telemetry Configuration.
 
 Centralizes configuration constants, API endpoints, read-only scopes, and loads
-the canonical 97-route inventory dynamically from data/seo-contract.json to avoid
-duplicate implementations.
+the canonical route inventory dynamically from data/page-state.json (the build
+output the page contract is derived from since PR #58) to avoid duplicate
+implementations.
 """
 
 from pathlib import Path
@@ -13,6 +14,7 @@ from typing import List, Dict, Any, Optional
 ROOT_DIR: Path = Path(__file__).resolve().parent.parent.parent
 DATA_DIR: Path = ROOT_DIR / "data"
 SEO_CONTRACT_PATH: Path = DATA_DIR / "seo-contract.json"
+PAGE_STATE_PATH: Path = DATA_DIR / "page-state.json"
 
 # Target Verified Identifiers
 WEBSITE_ORIGIN: str = "https://aitoolszone.tech"
@@ -44,19 +46,22 @@ def load_seo_contract(reload: bool = False) -> Dict[str, Any]:
 
 
 def get_canonical_routes(reload: bool = False) -> List[str]:
-    """Retrieve canonical routes directly from the existing SEO contract.
+    """Retrieve canonical routes from the build-derived page state.
 
-    Guarantees no duplicate route inventory is maintained in code.
-    Validates structural integrity and route counts.
+    Since PR #58 the page contract is derived from build output:
+    data/page-state.json is keyed by every canonical route the build
+    emitted. Guarantees no duplicate route inventory is maintained in code.
     """
-    contract = load_seo_contract(reload=reload)
-    routes: List[str] = contract.get("routes", [])
-    expected: int = contract.get("expected_pages", 97)
+    global _CACHED_CONTRACT
+    if _CACHED_CONTRACT is None or reload:
+        if not PAGE_STATE_PATH.exists():
+            raise FileNotFoundError(f"Build page state missing at: {PAGE_STATE_PATH}")
+        with open(PAGE_STATE_PATH, "r", encoding="utf-8") as f:
+            _CACHED_CONTRACT = json.load(f)
+    routes: List[str] = sorted(_CACHED_CONTRACT.keys())
 
-    if len(routes) != expected:
-        raise ValueError(
-            f"Route count mismatch in contract: found {len(routes)}, expected {expected}"
-        )
+    if not routes:
+        raise ValueError("Route inventory is empty in page state")
 
     # Sanity check canonical route formatting
     for r in routes:
@@ -67,6 +72,5 @@ def get_canonical_routes(reload: bool = False) -> List[str]:
 
 
 def get_expected_page_count() -> int:
-    """Return expected canonical page count from SEO contract."""
-    contract = load_seo_contract()
-    return int(contract.get("expected_pages", 97))
+    """Return the canonical page count from the build-derived page state."""
+    return len(get_canonical_routes())

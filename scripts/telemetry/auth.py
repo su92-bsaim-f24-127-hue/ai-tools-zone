@@ -142,7 +142,7 @@ def verify_connectivity() -> Dict[str, Any]:
     print(f"Search Console Property  : {GSC_PROPERTY_ID}")
     print(f"GA4 Property ID          : {GA4_PROPERTY_ID}")
 
-    # 1. Verify Route Contract Integrity (97 canonical routes)
+    # 1. Verify Route Contract Integrity (canonical routes from build page state)
     try:
         routes = get_canonical_routes()
         expected = get_expected_page_count()
