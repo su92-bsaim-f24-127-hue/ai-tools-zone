@@ -4,7 +4,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 import json
 import os
 root=Path(__file__).parent
-production=['index.html','404.html','styles.css','enhancements.css','catalog.js','app.js','search.js','whatsapp.js','measurement.js','theme.js','scene.js','favicon.ico','site.webmanifest','robots.txt','sitemap.xml','llms.txt','llms-full.txt','_headers','_redirects','googleade07204a5ea7ade.html','google536a56061139b8cf.html']
+production=['index.html','404.html','styles.css','enhancements.css','catalog.js','app.js','search.js','whatsapp.js','measurement.js','theme.js','scene.js','favicon.ico','site.webmanifest','robots.txt','sitemap.xml','llms.txt','llms-full.txt','study-a-price-reads-2026-12-10.csv','_headers','_redirects','googleade07204a5ea7ade.html','google536a56061139b8cf.html']
 if os.environ.get('INCLUDE_ADMIN') == '1':
     production += ['admin/index.html','admin/admin.js','admin/admin.css']
 production += ['CNAME', '.nojekyll']
