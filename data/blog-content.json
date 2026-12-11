@@ -5523,6 +5523,183 @@
         "/pricing/",
         "/guides/buy-ai-tools-without-credit-card-pakistan/"
       ]
+    },
+    {
+      "path": "/blog/notion-price-in-pakistan/",
+      "title": "Notion Price in Pakistan: Plus, Business and AI in Rupees",
+      "meta_title": "Notion Price in Pakistan: Plus, Business & AI in PKR",
+      "description": "Notion costs $10/mo (Plus) and $20/mo (Business) officially — about Rs 2,763 and Rs 5,526. See App Store PKR prices and the AI Tools Zone Notion Business price in rupees.",
+      "meta_description": "Notion Plus is $10/mo and Business $20/mo officially (about Rs 2,763 / Rs 5,526). App Store PKR prices, the ATZ Notion Business price, and how to pay by JazzCash or Easypaisa.",
+      "datePublished": "2026-12-10",
+      "dateLabel": "10 December 2026",
+      "dateModified": "2026-12-10",
+      "dateModifiedLabel": "10 December 2026",
+      "summary": "AI Tools Zone sells Notion Business in Pakistan for PKR 2,200 for 3 months — invitation access, delivery in 30 to 60 minutes over WhatsApp, and a 30-day replacement warranty, payable by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer. Bought directly from Notion, Plus costs $10 per member per month on annual billing ($12 monthly) and Business costs $20 per member per month on annual billing ($24 monthly) — about Rs 2,763 and Rs 5,526 at the State Bank interbank rate of Rs 276.30 (9 December 2026). This guide gives the official prices in PKR, the App Store Pakistan prices, what Notion AI actually costs, and the honest routes to pay from Pakistan.",
+      "include_faq_schema": true,
+      "keywords": [
+        "Notion price in Pakistan",
+        "how to buy Notion in Pakistan",
+        "Notion Business price Pakistan",
+        "Notion Plus price Pakistan",
+        "Notion AI price Pakistan",
+        "buy Notion Pakistan JazzCash",
+        "Notion price PKR",
+        "Notion for students Pakistan free"
+      ],
+      "sections": [
+        {
+          "heading": "How much does Notion cost in Pakistan?",
+          "paragraphs": [
+            "Notion costs $10 per member a month for Plus and $20 per member a month for Business when you pay yearly — about Rs 2,763 and Rs 5,526 at the State Bank interbank rate of Rs 276.30 (9 December 2026). The Free plan costs $0, and Enterprise is a custom quote. Only Business and Enterprise include Notion AI in full; Plus and Free get a limited AI trial.",
+            "The table below converts the official prices at that interbank rate. Notion's pricing page shows yearly billing by default (“Save up to 20% with yearly”) and the monthly rate is higher, so check the billing toggle before you compare. Rupee figures are indicative only — your bank applies its own rate, its foreign-transaction fee and the FBR Section 236Y advance tax of 0.5% (filers) or 1% (non-filers) on card payments abroad."
+          ],
+          "table": {
+            "headers": [
+              "Plan",
+              "Official price (per member)",
+              "About PKR / month",
+              "Notion AI"
+            ],
+            "rows": [
+              [
+                "Free",
+                "$0",
+                "Rs 0",
+                "Limited trial only"
+              ],
+              [
+                "Plus",
+                "$10 annual billing ($12 monthly)",
+                "About Rs 2,763 (Rs 3,316 monthly)",
+                "Limited trial only"
+              ],
+              [
+                "Business",
+                "$20 annual billing ($24 monthly)",
+                "About Rs 5,526 (Rs 6,631 monthly)",
+                "Included"
+              ],
+              [
+                "Enterprise",
+                "Custom quote",
+                "—",
+                "Included"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What does Notion AI cost?",
+          "paragraphs": [
+            "There is no separate Notion AI subscription to buy. Full Notion AI — Notion Agent, AI Meeting Notes, Enterprise Search (beta) and Custom Agents — comes with a Business seat at $20 per member a month, or with Enterprise on a custom quote. Each Business seat includes 1,500 Standard credits and 500 Select credits a month; extra credits cost $10 per 1,000. Notion retired the standalone $10 AI add-on in May 2025, so the plan price is now the AI price.",
+            "Plus ($10) and Free ($0) include only a limited trial of Notion Agent and AI Meeting Notes. If you need AI every day — drafting, summarising, searching across the workspace, meeting notes — Business is the cheapest plan that actually includes it. The trial is enough to test whether the assistant fits your workflow before you pay for a seat."
+          ]
+        },
+        {
+          "heading": "Notion Business price in Pakistan — the ATZ route",
+          "paragraphs": [
+            "AI Tools Zone lists [Notion Business](/products/notion-business/) at PKR 2,200 for 3 months, with invitation access, delivery in 30 to 60 minutes after payment confirmation on WhatsApp, and a 30-day replacement warranty. The listing is a Business workspace activation, not Notion's per-seat billing — how many members the workspace covers is confirmed in the WhatsApp chat before you pay, so ask before ordering if you need seats for a team.",
+            "The honest picture: AI Tools Zone is not the cheapest PKR listing in this lane — uniquedigitalpk lists Business at PKR 1,040 and malikdatacentre at Rs 1,250 for 3 months. The ATZ case is invitation access with a 30-day replacement warranty and local-wallet payment, not price leadership. Against official billing the gap is still wide: one Business seat costs $20 a month, or $60 for three months — about Rs 16,578 at the interbank rate — before your bank's fees and the 0.5%/1% advance tax."
+          ],
+          "table": {
+            "headers": [
+              "Route",
+              "Price",
+              "Access",
+              "Warranty"
+            ],
+            "rows": [
+              [
+                "Official Business (per seat)",
+                "$20/month on annual billing — about Rs 5,526 per seat, per month",
+                "Your own workspace, per-member billing",
+                "Notion support channels"
+              ],
+              [
+                "AI Tools Zone",
+                "PKR 2,200 for 3 months, flat",
+                "Invitation access to a Business workspace",
+                "30-day replacement warranty"
+              ],
+              [
+                "uniquedigitalpk (5 Dec 2026)",
+                "PKR 1,040",
+                "Workspace, WhatsApp delivery",
+                "25-day warranty on monthly subscriptions"
+              ],
+              [
+                "malikdatacentre",
+                "Rs 1,250 for 3 months; Rs 4,600 for 12 months",
+                "Workspace activation",
+                "Covers the plan period"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How to pay for Notion from Pakistan",
+          "paragraphs": [
+            "Notion charges in US dollars by card, and most Pakistani debit cards are not enabled for international online transactions by default — recurring foreign subscriptions are a common decline category even on enabled cards. When a card payment does go through, your bank converts the dollars at its own rate, adds its foreign-transaction fee, and collects the FBR Section 236Y advance tax — 0.5% if you are on the Active Taxpayer List, 1% if you are not, under the Tax Year 2027 rate card. Figures of 10% or 16% quoted on some websites match no current FBR card. The State Bank's FE Circular No. 07 of 2022 also caps international card spending, so large team bills can hit a limit.",
+            "Buying through AI Tools Zone removes the card from the process entirely: you pay a flat PKR 2,200 by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer — a domestic transfer, to which Section 236Y simply does not apply — and access is delivered on WhatsApp. Our guide to [buying AI tools without a credit card in Pakistan](/guides/buy-ai-tools-without-credit-card-pakistan/) explains the same route for other tools."
+          ]
+        },
+        {
+          "heading": "How to buy Notion Business in Pakistan",
+          "paragraphs": [
+            "First, open the [Notion Business product page](/products/notion-business/) and tap Order on WhatsApp, or message +92 343 017 3923 directly. Second, confirm the plan and the final price — PKR 2,200 for 3 months — and how many members the workspace covers, in the chat before paying. Third, transfer the amount by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer and share the receipt in the same chat. Fourth, your access is delivered by invitation within 30 to 60 minutes of payment confirmation. Fifth, open your Notion workspace and check that the Business features — Notion AI, 90-day page history, private teamspaces — are active; the listing carries a 30-day replacement warranty if anything is wrong. You can compare this price with the rest of the catalogue on the [AI subscription prices in Pakistan](/pricing/) page."
+          ]
+        },
+        {
+          "heading": "Notion Plus vs Business — which one do you need?",
+          "paragraphs": [
+            "Plus is the personal plan: unlimited blocks for a team, file uploads up to 5 GB (from 5 MB on Free), 30-day page history, 100 guests, custom forms and sites, charts and basic connections. Business adds everything in Plus plus full Notion AI, Notion Agent, AI Meeting Notes, Enterprise Search (beta), SAML single sign-on, private teamspaces, granular database permissions and 90-day page history. A solo user who only needs notes and wikis should stay on Plus — or on Free, if the block limit does not bite.",
+            "Students and educators get Plus free: the Plus plan (1-member limit) is free with a school email address, per Notion's pricing page — thousands of school email domains are eligible, not just .edu. It is the same Plus feature set, but Notion AI is still a trial only, so students who want the full assistant need Business. For a team that lives in Notion — wikis, sprint boards, client docs — Business is the plan that pays for itself in AI time saved. If you pay through the Apple App Store in Pakistan instead, Plus lists at PKR 3,500 a month (collected 9 December 2026) and Business at PKR 6,900 a month (App Store listing, 29 November 2026), both per member."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "name": "Notion — Pricing: Free, Plus, Business & Enterprise (official)",
+          "url": "https://www.notion.com/pricing"
+        },
+        {
+          "name": "FBR — Withholding Income Tax Rate Card, Tax Year 2027",
+          "url": "https://download1.fbr.gov.pk/Docs/202681113864992WithholdingTaxRatesCard2027.pdf"
+        }
+      ],
+      "faq": [
+        [
+          "How much is Notion Plus in Pakistan?",
+          "Plus costs $10 per member a month on annual billing — about Rs 2,763 at the SBP rate of Rs 276.30 (9 December 2026) — or $12 monthly, about Rs 3,316. On the Apple App Store in Pakistan, Plus lists at PKR 3,500 a month."
+        ],
+        [
+          "How much is Notion Business in Pakistan?",
+          "Business costs $20 per member a month on annual billing — about Rs 5,526 — or $24 monthly, about Rs 6,631. AI Tools Zone lists a 3-month Business workspace for PKR 2,200 with invitation access and a 30-day warranty."
+        ],
+        [
+          "Is Notion AI included in Plus?",
+          "No. Plus and Free include only a limited trial of Notion Agent and AI Meeting Notes. Full Notion AI — 1,500 Standard and 500 Select credits per seat a month — comes with Business and Enterprise."
+        ],
+        [
+          "Can I pay for Notion with JazzCash or Easypaisa?",
+          "Notion's own checkout takes cards only. Through AI Tools Zone you pay in PKR by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer, with access delivered on WhatsApp in 30 to 60 minutes."
+        ],
+        [
+          "Is Notion free for students in Pakistan?",
+          "Yes. The Plus plan (1-member limit) is free for students and educators who sign up with a school email address, according to Notion's pricing page. Notion AI is a trial only on the free Plus plan."
+        ],
+        [
+          "What is the cheapest way to get Notion Business in Pakistan?",
+          "Local PKR listings are far below official per-seat billing: AI Tools Zone lists 3 months at PKR 2,200, and other Pakistani stores list from PKR 1,040. Compare access type and warranty before price — ATZ's listing is invitation access with a 30-day replacement warranty."
+        ]
+      ],
+      "related": [
+        "/products/notion-business/",
+        "/pricing/",
+        "/blog/jazzcash-easypaisa-ai-tools-pakistan/",
+        "/buy-ai-tools-in-pakistan/",
+        "/blog/ai-tools-for-pakistani-freelancers/"
+      ]
     }
   ]
 }
