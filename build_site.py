@@ -250,7 +250,7 @@ schema['@graph'].append({'@type':'WebPage','@id':ORIGIN+'/#webpage','url':ORIGIN
 _no_warranty = [p for p in products if p['warranty'].strip().lower() in ('no warranty', 'none', 'no replacement warranty')]
 _warrantied_count = len(products) - len(_no_warranty)
 _no_warranty_names = ' and '.join(p['name'] for p in _no_warranty)
-_refund_answer = f'AI Tools Zone refunds a confirmed order in full when it cannot activate or deliver it within the stated time. During the warranty period, the team troubleshoots or replaces the account. Warranty length is 7 or 30 days on {_warrantied_count} of {len(products)} listings. {_no_warranty_names} has no replacement warranty, but its order is refunded if the account cannot be activated.'
+_refund_answer = f'AI Tools Zone refunds a confirmed order in full when it cannot activate or deliver it within the stated time. During the warranty period, the team troubleshoots or replaces the account. Warranty length is 7, 20 or 30 days on {_warrantied_count} of {len(products)} listings. {_no_warranty_names} has no replacement warranty, but its order is refunded if the account cannot be activated.'
 home_faqs = [
     ('What is AI Tools Zone?', 'AI Tools Zone is an independent store for AI and digital subscriptions in Pakistan. The store lists 32 plans with PKR prices. Buyers pay with JazzCash, Easypaisa or bank transfer, so no foreign card is needed.'),
     ('Which models and usage limits come with each AI assistant?', 'ChatGPT Plus, Claude Pro, Gemini Pro and DeepSeek Unlimited follow each vendor\'s plan terms. OpenAI, Anthropic, Google and DeepSeek set model access and usage limits and change them without notice. Each product page lists the features the seller confirmed on the verification date.'),

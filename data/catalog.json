@@ -825,10 +825,10 @@
     "description": "AI assistant for writing, coding and research, with higher usage limits, access to Claude's Opus, Sonnet and Haiku models, Projects, Artifacts, Research and Claude Code.",
     "price": 2200,
     "duration": "1 Month",
-    "access": "Private",
+    "access": "Shared",
     "delivery": "15\u201330 min",
-    "warranty": "7 Days",
-    "badge": "Private Access",
+    "warranty": "20 Days",
+    "badge": "Shared Access",
     "bestFor": [
       "Writing",
       "Coding",

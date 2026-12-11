@@ -16,7 +16,7 @@ CATEGORIES = [
             ),
             (
                 "What details should I confirm with support before making a payment?",
-                'Before transferring funds, always ask our WhatsApp agent to confirm four key points: 1) Current account availability and stock status; 2) The exact access type (<a href="/guides/private-vs-shared-access/">Private, Shared, Invitation, or License Key</a>); 3) Plan allowances (such as character limits on <a href="/products/elevenlabs/">ElevenLabs</a> or message quotas on <a href="/products/chatgpt-plus/">ChatGPT Plus</a>); and 4) The applicable replacement warranty period (31 of 32 listings include a 7-day or 30-day replacement warranty. Gemini Pro has none).'
+                'Before transferring funds, always ask our WhatsApp agent to confirm four key points: 1) Current account availability and stock status; 2) The exact access type (<a href="/guides/private-vs-shared-access/">Private, Shared, Invitation, or License Key</a>); 3) Plan allowances (such as character limits on <a href="/products/elevenlabs/">ElevenLabs</a> or message quotas on <a href="/products/chatgpt-plus/">ChatGPT Plus</a>); and 4) The applicable replacement warranty period (31 of 32 listings include a 7-day, 20-day or 30-day replacement warranty. Gemini Pro has none).'
             ),
             (
                 "Can I customize or bundle multiple subscriptions in a single order?",
@@ -127,7 +127,7 @@ CATEGORIES = [
             ),
             (
                 "Does Gemini Pro include a replacement warranty?",
-                'No. AI Tools Zone refunds a confirmed order that it cannot activate within the stated time. 31 of 32 listings include a 7-day or 30-day replacement warranty. Gemini Pro carries none.'
+                'No. AI Tools Zone refunds a confirmed order that it cannot activate within the stated time. 31 of 32 listings include a 7-day, 20-day or 30-day replacement warranty. Gemini Pro carries none.'
             ),
             (
                 "How do I claim a replacement if my account stops working?",
