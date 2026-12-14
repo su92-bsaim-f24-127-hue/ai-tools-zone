@@ -366,7 +366,9 @@
         "/use-cases/ai-tools-for-creators/",
         "/use-cases/ai-tools-for-developers/",
         "/categories/",
-        "/guides/private-vs-shared-access/"
+        "/guides/private-vs-shared-access/",
+        "/blog/capcut-pro-price-in-pakistan/",
+        "/blog/ai-tools-for-content-creators-pakistan/"
       ],
       "keywords": [
         "AI tools for freelancers in Pakistan",
@@ -462,7 +464,7 @@
     },
     {
       "path": "/blog/ai-tools-for-content-creators-pakistan/",
-      "title": "AI Tools for Pakistani Content Creators: plan the whole workflow",
+      "title": "AI Tools for Content Creators in Pakistan: Plan the Whole Workflow",
       "description": "Plan scripts, visuals, editing and voiceovers with AI tools while checking export limits, commercial rights and Pakistan availability.",
       "datePublished": "2026-10-22",
       "dateLabel": "22 October 2026",
@@ -497,6 +499,73 @@
             "Estimate the amount of usable output you produce in a month and include revisions, storage, collaboration and export needs. Check whether unused credits expire and whether plan limits match the volume you actually publish.",
             "Use one representative project as a pilot. If a free tier completes the task well enough, postpone an upgrade. If you buy through a marketplace, confirm availability, access, included limits and the final PKR amount before paying."
           ]
+        },
+        {
+          "heading": "AI subtitle generator for Pakistani creators: captions that survive export",
+          "paragraphs": [
+            "Captions are where most Pakistani short-form video wins or loses watch time, because a large share of Reels, TikTok and Shorts viewing happens with the sound off. The practical test for an AI subtitle generator in Pakistan is not the demo language list — it is whether Urdu and Roman Urdu speech, names and code-switching into English survive the export without an hour of manual correction.",
+            "For most creators the caption step lives inside the editor rather than a separate subscription. [CapCut Pro](/products/capcut-pro/) includes auto-captions alongside its templates and AI tools; the current [CapCut Pro price in Pakistan](/blog/capcut-pro-price-in-pakistan/) is PKR 900/month on AI Tools Zone, Private access with a 7-day replacement warranty. Test one real clip with your own voice and background noise before paying — if names and Urdu phrases need heavy fixing, no caption tool will save the workflow."
+          ]
+        },
+        {
+          "heading": "Thumbnails: what the best AI thumbnail generator setup looks like",
+          "paragraphs": [
+            "Thumbnails are a design task, not a generation task: a readable face or product shot, two to four words of large text, and contrast that survives a phone screen. AI image generation helps with backgrounds and cut-outs, but the layout, text and brand consistency are what get the click, and those live in a design tool.",
+            "That is why most Pakistani creators run thumbnails through Canva rather than a standalone generator. AI Tools Zone lists [Canva Pro Edu](/products/canva-pro-edu/) at PKR 1,300/year by invitation access with a 30-day replacement warranty, which covers Brand Kit and background removal for repeatable thumbnail templates. Build two or three locked templates, then swap the photo and headline per video instead of designing from zero each time."
+          ]
+        },
+        {
+          "heading": "Podcast workflow: recording, editing and voice tools",
+          "paragraphs": [
+            "A podcast workflow has three paid-tool decision points: cleaning up the recording, editing by transcript instead of waveform, and generating narration or a cloned voice for segments you cannot record. Buy for the step that actually eats your week; a weekly show with clean audio may need none of them.",
+            "For transcript-based editing, [Descript Creator](/products/descript-creator/) is listed at PKR 5,320/month, Private access with a 7-day replacement warranty. For generated narration, [ElevenLabs](/products/elevenlabs/) is PKR 3,800/month, Private access with a 30-day replacement warranty — and only clone a voice with the owner's clear permission, checking the provider's current commercial-use rules first."
+          ]
+        },
+        {
+          "heading": "The creator PKR stack: current prices, access and warranty",
+          "paragraphs": [
+            "A realistic starter stack for a Pakistani creator is one assistant for scripts, one editor with captions, one design tool for thumbnails, and voice only if the format needs it. Current AI Tools Zone listings, payable by JazzCash, Easypaisa or Raast:"
+          ],
+          "table": {
+            "columns": [
+              "Job",
+              "Tool",
+              "AI Tools Zone price",
+              "Access / warranty"
+            ],
+            "rows": [
+              [
+                "Scripts and outlines",
+                "ChatGPT Plus",
+                "PKR 3,000/month",
+                "Private / 30-day replacement warranty"
+              ],
+              [
+                "Editing and auto-captions",
+                "CapCut Pro",
+                "PKR 900/month",
+                "Private / 7-day replacement warranty"
+              ],
+              [
+                "Thumbnails and design",
+                "Canva Pro Edu",
+                "PKR 1,300/year",
+                "Invitation / 30-day replacement warranty"
+              ],
+              [
+                "Podcast transcript editing",
+                "Descript Creator",
+                "PKR 5,320/month",
+                "Private / 7-day replacement warranty"
+              ],
+              [
+                "AI narration and voice",
+                "ElevenLabs",
+                "PKR 3,800/month",
+                "Private / 30-day replacement warranty"
+              ]
+            ]
+          }
         }
       ],
       "references": [
@@ -536,15 +605,21 @@
         "/compare/capcut-vs-canva/",
         "/compare/capcut-vs-runway/",
         "/categories/ai-voice/",
-        "/products/elevenlabs/"
+        "/products/elevenlabs/",
+        "/blog/capcut-pro-price-in-pakistan/"
       ],
       "keywords": [
         "AI tools for content creators in Pakistan",
         "AI video tools for Pakistani creators",
-        "AI subscriptions for content creators"
+        "AI subscriptions for content creators",
+        "ai subtitle generator pakistan",
+        "best ai thumbnail generator",
+        "ai tools for podcasters pakistan"
       ],
       "meta_title": "AI Tools for Content Creators in Pakistan | AI Tools Zone",
-      "meta_description": "Accelerate video production, scriptwriting, and thumbnail design with AI tools for content creators in Pakistan. Practical workflows for YouTube & TikTok."
+      "meta_description": "Accelerate video production, scriptwriting, and thumbnail design with AI tools for content creators in Pakistan. Practical workflows for YouTube & TikTok.",
+      "dateModified": "2026-12-14",
+      "dateModifiedLabel": "14 December 2026"
     },
     {
       "path": "/blog/ai-subscription-vs-api-credits-pakistan/",
@@ -1286,7 +1361,8 @@
         "/guides/private-vs-shared-access/",
         "/blog/jazzcash-easypaisa-ai-tools-pakistan/",
         "/blog/avoiding-account-bans-shared-ai-tools-pakistan/",
-        "/blog/new-year-ai-tools-deals-pakistan/"
+        "/blog/new-year-ai-tools-deals-pakistan/",
+        "/blog/capcut-pro-price-in-pakistan/"
       ],
       "keywords": [
         "cheap ai subscriptions pakistan",
@@ -1707,7 +1783,8 @@
         "/products/veo-3-ultra/",
         "/products/elevenlabs/",
         "/compare/capcut-vs-runway/",
-        "/categories/ai-video/"
+        "/categories/ai-video/",
+        "/blog/capcut-pro-price-in-pakistan/"
       ],
       "keywords": [
         "best ai video generator pakistan",
@@ -4268,8 +4345,8 @@
       "meta_description": "Canva Pro price in Pakistan: PKR 1,300 for 1 year of Canva Pro Edu on AI Tools Zone, with Brand Kit and Magic Studio. Pay via JazzCash or Easypaisa.",
       "datePublished": "2026-11-20",
       "dateLabel": "20 November 2026",
-      "dateModified": "2026-11-20",
-      "dateModifiedLabel": "20 November 2026",
+      "dateModified": "2026-12-14",
+      "dateModifiedLabel": "14 December 2026",
       "summary": "Canva Pro Edu costs PKR 1,300 for one full year on AI Tools Zone — invitation access on your own Canva account, with 100M+ premium assets, the 1-click background remover, Magic Studio AI tools and Brand Kit, delivered in 15–30 minutes with a 30-day replacement warranty. Buying Canva Pro directly from Canva costs $144 per year, about PKR 39,819 at the interbank rate before your bank's margin, fees and advance tax — and Canva does not accept JazzCash or Easypaisa. This guide sets out the official Canva plans, what the AI Tools Zone listing actually includes, and how to pay in rupees.",
       "include_faq_schema": true,
       "keywords": [
@@ -4278,7 +4355,9 @@
         "Canva Pro Edu Pakistan",
         "Canva Pro price in PKR",
         "how to buy Canva Pro in Pakistan without credit card",
-        "Canva Pro JazzCash Easypaisa"
+        "Canva Pro JazzCash Easypaisa",
+        "canva subscription",
+        "canva subscription price in pakistan"
       ],
       "sections": [
         {
@@ -4423,6 +4502,10 @@
         [
           "What happens when my Canva Pro Edu year ends?",
           "Your designs remain stored in your Canva account. To keep the Pro features, renew the workspace invitation on WhatsApp for another year at the then-current listed price."
+        ],
+        [
+          "What does a Canva subscription cost in Pakistan?",
+          "On AI Tools Zone, the Canva subscription listed is Canva Pro Edu at PKR 1,300 for one year, activated by invitation access with a 30-day replacement warranty, payable by JazzCash or Easypaisa. Be clear on what that is: Pro Edu is an education-plan seat, not a retail Canva Pro subscription bought from Canva, so confirm the exact plan and features on WhatsApp before paying."
         ]
       ],
       "related": [
@@ -4450,6 +4533,7 @@
       "summary": "AI Tools Zone sells Runway in Pakistan for PKR 3,500 per month — private access, delivery in 15 to 30 minutes over WhatsApp, and a 7-day replacement warranty, payable by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer. Bought directly from Runway, plans run from a free tier to $95/month. This guide gives the real official prices in PKR, explains what the credits actually buy on Runway's current Gen-4.5 model, and notes one important change: Runway retired its Gen-3 models in July 2026.",
       "include_faq_schema": true,
       "keywords": [
+        "runway ai price in pakistan",
         "Runway AI subscription Pakistan",
         "Runway ML price in Pakistan",
         "buy Runway subscription Pakistan",
@@ -5239,7 +5323,8 @@
         "/compare/capcut-vs-runway/",
         "/compare/capcut-vs-canva/",
         "/guides/buy-ai-tools-without-credit-card-pakistan/",
-        "/pricing/"
+        "/pricing/",
+        "/blog/ai-tools-for-content-creators-pakistan/"
       ]
     },
     {
@@ -5615,8 +5700,8 @@
       "meta_description": "Netflix packages price in Pakistan: official plans Rs 250-1,100/month, plus how to pay with JazzCash or Easypaisa for a 4K profile slot at PKR 1,000.",
       "datePublished": "2026-12-11",
       "dateLabel": "11 December 2026",
-      "dateModified": "2026-12-11",
-      "dateModifiedLabel": "11 December 2026",
+      "dateModified": "2026-12-14",
+      "dateModifiedLabel": "14 December 2026",
       "image": {
         "src": "/assets/products/netflix-brand.webp",
         "alt": "Netflix packages price in Pakistan - Premium 4K profile slot",
@@ -5631,7 +5716,9 @@
         "how to pay for netflix in pakistan",
         "how to buy netflix premium in pakistan",
         "buy netflix with jazzcash pakistan",
-        "netflix price in pakistan"
+        "netflix price in pakistan",
+        "netflix subscription pakistan",
+        "netflix subscription price pakistan"
       ],
       "sections": [
         {
@@ -5684,6 +5771,14 @@
         [
           "Netflix price kitni hai Pakistan mein?",
           "Official Netflix Pakistan mein Rs 250 (Mobile) se Rs 1,100 (Premium 4K) per month hai, card se pay hota hai. Bina card ke, ek 4K profile slot PKR 1,000/month JazzCash ya Easypaisa se mil sakta hai - pehle WhatsApp par confirm karein."
+        ],
+        [
+          "What is the Netflix subscription price in Pakistan?",
+          "Official Netflix subscription prices in Pakistan are Rs 250/month (Mobile), Rs 450 (Basic), Rs 800 (Standard) and Rs 1,100 (Premium), billed by card. AI Tools Zone is not the cheapest route: it lists one Premium 4K profile slot at PKR 1,000/month, shared access with a 30-day replacement warranty, for buyers who cannot pay Netflix by card and want to pay by JazzCash or Easypaisa instead."
+        ],
+        [
+          "How do I get a Netflix subscription in Pakistan without a card?",
+          "Netflix itself bills by card in Pakistan, so JazzCash and Easypaisa do not pay Netflix directly. The local-payment route is a Pakistani store: confirm the access type (a slot is shared access, not a private account), the PKR price and the replacement warranty on WhatsApp before paying. If you have a card Netflix accepts and watch alone, official Mobile at Rs 250 is cheaper than any store offer."
         ]
       ],
       "related": [
