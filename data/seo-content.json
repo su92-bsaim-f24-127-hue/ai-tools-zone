@@ -6,7 +6,8 @@
       "heading": "AI assistants and writing tools in Pakistan",
       "intro": [
         "Compare ChatGPT and Gemini for drafting, studying and working through questions. The useful choice starts with the tasks you repeat, then the access arrangement you can accept.",
-        "Test the same real prompt with each vendor where a trial or free option is available. Check whether the answer follows your instructions and whether you can verify its sources. A fluent answer is not evidence that a fact is correct. Ready to subscribe? Our step-by-step guide explains [how to buy ChatGPT Plus in Pakistan](/how-to-buy-chatgpt-plus-in-pakistan/) with local payment methods."
+        "Test the same real prompt with each vendor where a trial or free option is available. Check whether the answer follows your instructions and whether you can verify its sources. A fluent answer is not evidence that a fact is correct. Ready to subscribe? Our step-by-step guide explains [how to buy ChatGPT Plus in Pakistan](/how-to-buy-chatgpt-plus-in-pakistan/) with local payment methods.",
+        "Confused by the name change? See [Gemini Advanced price in Pakistan](/compare/gemini-pro-vs-gemini-advanced-pakistan/) explained honestly."
       ],
       "choose": "For writing, compare an outline, a revision and a source-checking task. For study, ask for an explanation and practice questions. Check file support, usage limits and account privacy for the actual offer before paying.",
       "faq": [
@@ -29,7 +30,8 @@
         "/blog/deepseek-vs-chatgpt-plus-pakistan/",
         "/blog/how-to-pay-for-chatgpt-plus-pakistan/",
         "/use-cases/ai-tools-for-students/",
-        "/pricing/"
+        "/pricing/",
+        "/compare/gemini-pro-vs-gemini-advanced-pakistan/"
       ],
       "meta_title": "AI Assistants & Writing in Pakistan | AI Tools Zone",
       "meta_description": "Compare top AI writing assistants in Pakistan. Review transparent PKR prices and plan details for ChatGPT Plus, Gemini Pro, Claude Pro, and Perplexity."
@@ -576,7 +578,7 @@
         ],
         [
           "How to make the choice",
-          "Prefer the option that completes your repeated tasks with acceptable review effort and account conditions. If either vendor offers a suitable free option, test your workflow before paying. For confidential documents, understand the account and workspace controls first."
+          "Prefer the option that completes your repeated tasks with acceptable review effort and account conditions. If either vendor offers a suitable free option, test your workflow before paying. For confidential documents, understand the account and workspace controls first. Buying guides: [how to buy ChatGPT Plus in Pakistan](/how-to-buy-chatgpt-plus-in-pakistan/) and [buy Gemini Pro with JazzCash](/blog/how-to-pay-for-gemini-pro-in-pakistan/)."
         ]
       ],
       "faq": [
@@ -601,7 +603,9 @@
         "/categories/ai-assistants/",
         "/alternatives/chatgpt/",
         "/use-cases/ai-tools-for-students/",
-        "/compare/claude-vs-gemini/"
+        "/compare/claude-vs-gemini/",
+        "/how-to-buy-chatgpt-plus-in-pakistan/",
+        "/blog/how-to-pay-for-gemini-pro-in-pakistan/"
       ],
       "sources": [
         [
@@ -1849,7 +1853,7 @@
     {
       "path": "/compare/gemini-pro-vs-gemini-advanced-pakistan/",
       "type": "compare",
-      "title": "Gemini Pro vs Gemini Advanced in Pakistan: Prices, Plans & the Naming Confusion Explained",
+      "title": "Gemini Pro vs Gemini Advanced in Pakistan: Price & Plans",
       "description": "Gemini Advanced no longer exists — Google renamed it Google AI Pro. Compare Google's official Pakistan prices (AI Plus Rs 1,400/mo, AI Pro Rs 5,600/mo) with AI Tools Zone's Gemini Pro slot listing at PKR 2,000/year, and what the difference actually is.",
       "answer": "They are not two competing plans. Gemini Advanced was the old name for Google's paid Gemini plan; Google renamed it Google AI Pro. Separately, 'Gemini Pro' is the name of Google's model tier — and the name sellers in Pakistan use for Gemini listings. Google's own AI Pro subscription costs Rs 5,600/month in Pakistan; the AI Tools Zone listing called Gemini Pro is slot access for one year at PKR 2,000 with no warranty. Different products, different prices — this page separates them.",
       "products": [
@@ -1871,7 +1875,7 @@
       "sections": [
         [
           "Why the names confuse everyone",
-          "Google has used 'Pro' for two different things: the Gemini Pro model family, and plan names that changed over time. The paid plan launched as Gemini Advanced, then Google renamed the plan Google AI Pro. So 'Gemini Pro vs Gemini Advanced' is not a choice between two current products — one is a model name and a seller label, the other is a retired plan name. Any seller still advertising 'Gemini Advanced' in December 2026 is using last year's name; ask what you actually get."
+          "Google has used 'Pro' for two different things: the Gemini Pro model family, and plan names that changed over time. The paid plan launched as Gemini Advanced, then Google renamed the plan Google AI Pro. So 'Gemini Pro vs Gemini Advanced' is not a choice between two current products — one is a model name and a seller label, the other is a retired plan name. Any seller still advertising 'Gemini Advanced' in December 2026 is using last year's name; ask what you actually get. Price first: Google AI Pro direct is Rs 5,600/month. AI Tools Zone Gemini Pro is PKR 2,000 for 1 year, slot access, no warranty, payable by JazzCash or Easypaisa with 15-30 minute delivery."
         ],
         [
           "What Google sells now in Pakistan",
@@ -1916,7 +1920,9 @@
         "/compare/chatgpt-vs-gemini/",
         "/compare/claude-vs-gemini/",
         "/blog/chatgpt-plus-vs-gemini-pro-pakistan/",
-        "/pricing/"
+        "/pricing/",
+        "/products/gemini-pro/",
+        "/blog/how-to-pay-for-gemini-pro-in-pakistan/"
       ],
       "sources": [
         [
@@ -1928,8 +1934,8 @@
           "https://gemini.google/about/"
         ]
       ],
-      "meta_title": "Gemini Pro vs Gemini Advanced Pakistan: Prices & Plans | AI Tools Zone",
-      "meta_description": "Gemini Advanced is now Google AI Pro. Official Pakistan prices (Plus Rs 1,400/mo, Pro Rs 5,600/mo) vs AI Tools Zone's PKR 2,000/year Gemini Pro slot listing — the honest difference."
+      "meta_title": "Gemini Pro vs Gemini Advanced in Pakistan: Price & Plans",
+      "meta_description": "Gemini Advanced is now Google AI Pro (Rs 5,600/mo official). ATZ Gemini Pro slot: PKR 2,000/year, no warranty. Honest difference, JazzCash payment."
     }
   ]
 }
