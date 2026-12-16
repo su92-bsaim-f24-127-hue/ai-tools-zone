@@ -2673,7 +2673,8 @@
         "/products/quillbot-premium/",
         "/products/coursera-plus-premium/",
         "/pricing/",
-        "/blog/ai-tools-for-entry-test-preparation-pakistan/"
+        "/blog/ai-tools-for-entry-test-preparation-pakistan/",
+        "/blog/ai-tools-for-school-students-pakistan/"
       ],
       "meta_title": "AI Tools for Students in Pakistan (2026) | AI Tools Zone",
       "meta_description": "Discover the best AI tools for university students and researchers in Pakistan. Academic writing, literature review, thesis editing, coding, and PKR costs."
@@ -3076,7 +3077,8 @@
         "/products/grammarly-premium/",
         "/products/cursor-ai-pro/",
         "/products/canva-pro-edu/",
-        "/pricing/"
+        "/pricing/",
+        "/blog/ai-tools-for-school-students-pakistan/"
       ],
       "meta_title": "Cheap AI Tools for Students PK (2026) | AI Tools Zone"
     },
@@ -3880,8 +3882,8 @@
       "meta_description": "ElevenLabs price in Pakistan: PKR 3,800/month for 130,000 credits, voice cloning and Urdu text-to-speech. Buy via JazzCash or Easypaisa, no foreign card needed.",
       "datePublished": "2026-11-18",
       "dateLabel": "18 November 2026",
-      "dateModified": "2026-12-14",
-      "dateModifiedLabel": "14 December 2026",
+      "dateModified": "2026-12-16",
+      "dateModifiedLabel": "16 December 2026",
       "summary": "ElevenLabs costs PKR 3,800 per month on AI Tools Zone — a private plan listing 130,000 credits per month, voice cloning and multilingual speech, with a 30-day replacement warranty. Buying directly from ElevenLabs, the most popular tier (Creator) costs $22/month, about PKR 6,085 at the interbank rate before your bank's margin, fees and advance tax — and many Pakistani cards decline the recurring charge entirely. This guide compares the official plans, the current first-month offer, and the local PKR option, and explains how to pay via JazzCash or Easypaisa.",
       "include_faq_schema": true,
       "keywords": [
@@ -3941,9 +3943,9 @@
           }
         },
         {
-          "heading": "Current ElevenLabs offer (Starter $1 badged to 15 December 2026)",
+          "heading": "Current ElevenLabs offer (Starter $1 badged to 29 December 2026)",
           "paragraphs": [
-            "ElevenLabs' Black Friday annual deal ended on 1 December 2026. The current offer, on monthly billing, is a discounted first month: Starter is $1 for the first month (then $6/month) and Creator is $11 for the first month (then $22/month), each usable once; the $1 Starter price is badged until 15 December 2026 on ElevenLabs' pricing page, while the Creator $11 first month shows no end-date badge. If you can pay internationally, the $1 Starter month is a cheap way to test the commercial licence and Instant Voice Cloning. If you prefer paying month-to-month in rupees with local support and no dollar card, the AI Tools Zone plan at PKR 3,800/month is the alternative — our [December AI tools deals guide](/blog/december-ai-tools-deals-pakistan/) tracks which offers are still live."
+            "ElevenLabs' Black Friday annual deal ended on 1 December 2026. The current offer, on monthly billing, is a discounted first month: Starter is $1 for the first month (then $6/month) and Creator is $11 for the first month (then $22/month), each usable once; the $1 Starter price is badged until 29 December 2026 on ElevenLabs' pricing page, while the Creator $11 first month shows no end-date badge. If you can pay internationally, the $1 Starter month is a cheap way to test the commercial licence and Instant Voice Cloning. If you prefer paying month-to-month in rupees with local support and no dollar card, the AI Tools Zone plan at PKR 3,800/month is the alternative — our [December AI tools deals guide](/blog/december-ai-tools-deals-pakistan/) tracks which offers are still live."
           ]
         },
         {
@@ -4021,7 +4023,7 @@
         ],
         [
           "Is the ElevenLabs $1 first-month offer worth it?",
-          "Starter is $1 for the first month (then $6/month), badged until 15 December 2026, and Creator is $11 for the first month (then $22/month) with no end date shown, each usable once on monthly billing on ElevenLabs' own site. It is the cheapest official route if you can pay in dollars; the PKR plan suits creators who prefer monthly local payments with a replacement warranty."
+          "Starter is $1 for the first month (then $6/month), badged until 29 December 2026, and Creator is $11 for the first month (then $22/month) with no end date shown, each usable once on monthly billing on ElevenLabs' own site. It is the cheapest official route if you can pay in dollars; the PKR plan suits creators who prefer monthly local payments with a replacement warranty."
         ],
         [
           "What are the ElevenLabs pricing plans?",
@@ -7059,6 +7061,100 @@
       "meta_description": "AI tools for entry test preparation in Pakistan: MCQ practice and revision for MDCAT, ECAT and NAT, free options and PKR prices via JazzCash.",
       "image": {
         "alt": "AI tools for university admission entry test preparation in Pakistan",
+        "height": 630,
+        "src": "/assets/products/chatgpt-brand.webp",
+        "width": 1200
+      }
+    },
+    {
+      "path": "/blog/ai-tools-for-school-students-pakistan/",
+      "title": "AI Tools for School Students in Pakistan: Matric and FSc Guide",
+      "description": "AI tools for school students in Pakistan: free options for Matric, FSc and board exam revision, what paid plans cost in PKR, and honest limits.",
+      "datePublished": "2026-12-16",
+      "dateLabel": "16 December 2026",
+      "dateModified": "2026-12-16",
+      "dateModifiedLabel": "16 December 2026",
+      "summary": "AI tools for school students in Pakistan are mostly free: a general AI chatbot explains Matric and FSc concepts, generates board-style practice questions and builds a revision plan from your syllabus. Paid plans only add higher limits and stronger maths and science reasoning. This guide covers what to use for board exams, how to study with AI without fooling yourself, and what paid tools cost in PKR if your family decides to buy one.",
+      "sections": [
+        {
+          "heading": "Which AI Tools Help School Students in Pakistan?",
+          "paragraphs": [
+            "Start free. A general AI chatbot on a free plan can explain a Class 9 physics derivation step by step, simplify a Class 11 chemistry topic, translate difficult English into Urdu, and quiz you one question at a time. For most school students in Pakistan, that free tier covers daily homework help and revision.",
+            "Match the tool to the job: a chatbot for explanations and practice questions, a grammar checker for English essays, and a design tool for school presentations. University students need research and thesis tools, which our separate guide to the best AI tools for students in Pakistan covers; school and college students mainly need concept clarity plus board-pattern practice."
+          ]
+        },
+        {
+          "heading": "AI Tools for Matric Students in Pakistan",
+          "paragraphs": [
+            "For Matric (Class 9 and 10), use AI against your board syllabus, not instead of it. Ask for short questions and MCQs from one chapter at a time, answer before scrolling, and make the AI explain why each wrong option is wrong. Keep a list of topics you miss and re-test them a few days later; that error list is where board marks come from.",
+            "Two warnings matter. AI can invent questions that do not match your board's pairing scheme and can state wrong answers confidently, so cross-check anything surprising against your textbook. And use AI for preparation only: phones and AI help are not allowed in the board exam hall."
+          ]
+        },
+        {
+          "heading": "AI Tools for FSc Students in Pakistan",
+          "paragraphs": [
+            "FSc Pre-Medical and Pre-Engineering students face heavier maths, physics, chemistry and biology. AI helps most as a step-by-step explainer: paste a numerical, ask for the method before the answer, then solve a similar problem yourself without help. For biology, ask AI to turn a long topic into a comparison table, then redraw it from memory.",
+            "If you are also aiming at MDCAT or ECAT, build the board foundation first; our entry test preparation guide and MDCAT guide cover that next step. Free plans usually suffice during the session; a paid month makes sense only in final revision, when you practise daily and hit free limits."
+          ]
+        },
+        {
+          "heading": "How to Build an AI Study Planner for Board Exams in Pakistan",
+          "paragraphs": [
+            "Give the AI your exam date, subjects and weak chapters, and ask for a week-by-week revision plan with daily quizzes. Then adjust it honestly: a plan you follow at 70 percent beats a perfect plan you abandon. Finish each week with one past-paper section in exam conditions, no AI, marked against the board's marking scheme.",
+            "Matric aur FSc mein AI sirf samajhne aur practice ke liye hai - asal marks textbook, past papers aur apni likhai se aate hain. Use AI to understand faster, then prove it on paper."
+          ]
+        },
+        {
+          "heading": "What Do Paid AI Tools Cost in Pakistan (PKR)?",
+          "paragraphs": [
+            "At AI Tools Zone, verified on 16 December 2026: ChatGPT Plus is PKR 3,000/month with Private access and a 30-day replacement warranty; Claude Pro is PKR 2,200/month with Shared access and a 20-day replacement warranty; Perplexity Pro is PKR 1,400/month with Private access and a 7-day replacement warranty; Grammarly Premium is PKR 750/month and QuillBot Premium is PKR 450/month for English writing help. Payment is by JazzCash, Easypaisa, bank transfer (IBFT/Raast) or SadaPay/NayaPay via Raast, with delivery in 15-30 minutes after payment confirmation.",
+            "Most school students do not need any of these. If a paid plan is bought, one tool for one revision month is enough, and a parent should confirm the price, access type and warranty on WhatsApp before payment, because seller-listed prices can change. AI Tools Zone is an independent store, not affiliated with any board or school."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "name": "Board of Intermediate and Secondary Education (BISE) Lahore",
+          "url": "https://www.biselahore.com/"
+        }
+      ],
+      "faq": [
+        [
+          "Which AI tools are best for school students in Pakistan?",
+          "Free general AI chatbots cover most needs: concept explanations, board-style practice questions and revision planning for Matric and FSc. Add a grammar checker for English essays only if writing is a weak subject. Verify AI answers against your textbook, because AI can be wrong."
+        ],
+        [
+          "Can AI help with Matric and FSc board exams?",
+          "Yes, for preparation: AI can quiz you chapter by chapter, explain weak topics and plan revision. It cannot replace your textbook, past papers or the board syllabus, and AI help is not allowed in the exam hall."
+        ],
+        [
+          "Are AI tools for school students free in Pakistan?",
+          "Mostly, yes. Free plans handle daily study for most students. Paid plans add higher limits; at AI Tools Zone ChatGPT Plus is PKR 3,000/month Private and Claude Pro is PKR 2,200/month Shared, payable by JazzCash or Easypaisa if a family chooses to buy."
+        ],
+        [
+          "How should parents pay for AI tools in Pakistan?",
+          "Through AI Tools Zone, payment is by JazzCash, Easypaisa, bank transfer (IBFT/Raast) or SadaPay/NayaPay via Raast, with delivery in 15-30 minutes. Confirm the current price, access type and warranty on WhatsApp before paying."
+        ]
+      ],
+      "related": [
+        "/blog/best-ai-tools-for-students-pakistan/",
+        "/blog/cheap-ai-tools-for-students-pakistan/",
+        "/blog/ai-tools-for-entry-test-preparation-pakistan/",
+        "/blog/ai-tools-for-mdcat-preparation-pakistan/",
+        "/products/chatgpt-plus/",
+        "/pricing/"
+      ],
+      "keywords": [
+        "ai tools for school students pakistan",
+        "ai tools for matric students pakistan",
+        "ai tools for fsc students pakistan",
+        "ai tools for board exams pakistan",
+        "ai study planner pakistan"
+      ],
+      "meta_title": "AI Tools for School Students in Pakistan",
+      "meta_description": "AI tools for school students in Pakistan: free Matric, FSc and board exam help, AI revision planning and honest PKR prices, pay via JazzCash.",
+      "image": {
+        "alt": "AI tools for school students in Pakistan studying for Matric and FSc board exams",
         "height": 630,
         "src": "/assets/products/chatgpt-brand.webp",
         "width": 1200
