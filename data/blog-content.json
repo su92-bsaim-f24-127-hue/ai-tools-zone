@@ -122,7 +122,8 @@
         "/blog/ai-tools-for-shopify-pakistan/",
         "/blog/ai-tools-for-crm-pakistan/",
         "/blog/ai-tools-for-clinics-pakistan/",
-        "/blog/ai-agent-builder-pakistan/"
+        "/blog/ai-agent-builder-pakistan/",
+        "/blog/ai-tools-for-real-estate-pakistan/"
       ],
       "keywords": [
         "AI phone agents Pakistan",
@@ -5049,13 +5050,13 @@
     {
       "path": "/blog/github-copilot-price-in-pakistan/",
       "title": "GitHub Copilot Price in Pakistan: Plans, AI Credits & How to Buy",
-      "meta_title": "GitHub Copilot Price in Pakistan (2026) | AI Tools Zone",
+      "meta_title": "GitHub Copilot Price in Pakistan | Pro Plan & Credits",
       "description": "GitHub Copilot in Pakistan for PKR 2,500/month at AI Tools Zone — official GitHub plans and AI Credits explained, and how to pay by JazzCash or Easypaisa.",
-      "meta_description": "GitHub Copilot in Pakistan for PKR 2,500/month — private access, JazzCash and Easypaisa, 7-day warranty. Official plans and AI Credits explained.",
+      "meta_description": "GitHub Copilot price in Pakistan: PKR 2,500/month Private access via JazzCash or Easypaisa, official Pro $10 compared, and how AI Credits burn.",
       "datePublished": "2026-11-26",
       "dateLabel": "26 November 2026",
-      "dateModified": "2026-11-26",
-      "dateModifiedLabel": "26 November 2026",
+      "dateModified": "2027-01-02",
+      "dateModifiedLabel": "2 January 2027",
       "summary": "AI Tools Zone sells GitHub Copilot in Pakistan for PKR 2,500 per month — private access, delivery in 15 to 30 minutes over WhatsApp, and a 7-day replacement warranty, payable by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer. Bought directly from GitHub, Copilot Pro costs $10/month, Pro+ $39 and Max $100, and since June 2026 chat and agent usage is metered in GitHub AI Credits. This guide gives the real official prices in PKR, explains what the credits actually buy, and covers the free Student route honestly.",
       "include_faq_schema": true,
       "keywords": [
@@ -5153,6 +5154,14 @@
           "paragraphs": [
             "Ordering follows the same WhatsApp process as every AI Tools Zone listing. First, open the [GitHub Copilot product page](/products/github-copilot/) and tap Order on WhatsApp (+92 343 017 3923). Support confirms the available plan and the final price of PKR 2,500 for one month before you pay anything. You then transfer the PKR amount by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer and share the payment screenshot in the same chat.",
             "Access is delivered within 15 to 30 minutes of payment confirmation, and the listing carries a 7-day replacement warranty. Once activated, sign in to the Copilot extension in your IDE with the provided access and completions work immediately; chat and agent features draw on the plan's AI Credits allowance described above. Freelancers can pair this with the workflow tips in our [AI tools for Pakistani freelancers](/blog/ai-tools-for-pakistani-freelancers/) guide."
+          ]
+        },
+        {
+          "heading": "The credit-burn test: completions are free, agent work is not",
+          "paragraphs": [
+            "Copilot Pro runs on two different meters, and only one of them can surprise you. Code completions and next-edit suggestions do not consume AI Credits and are unlimited on paid plans. Chat, agent mode, CLI and code review do consume credits - Pro includes 1,500 credits a month (1,000 base plus 500 flex), and at GitHub's rate of 1 credit = $0.01 that is $15 of metered usage inside a $10 plan. Spread over 20 working days, your daily budget is about 75 credits; the question is never the headline price, it is whether your chat and agent habits fit inside that daily line.",
+            "Worked example one: a developer who mainly accepts completions, asks a few chat questions a day and runs no agent sessions will usually finish the month with credits to spare - for them Pro is effectively a flat subscription. Worked example two: a developer who delegates multi-file agent tasks and PR reviews daily is spending from the meter all day, and the same plan can run dry before month-end, after which extra usage is billed or the metered features pause depending on settings. Same PKR 2,500 listing, opposite experience - which is why the plan name and credit allowance must be confirmed before paying, not assumed from the word Pro.",
+            "Pakistan-specific check: run a three-day log before renewing or upgrading. Note each day's credit use from your GitHub billing view, multiply the daily average by your working days, and compare it with 1,500. If you land well under, Pro is enough and a higher tier buys credits you will not use; if you land over, budget for Pro+ or extra credits instead of discovering it mid-sprint. Then confirm plan name, access type, duration, delivery time and replacement warranty on WhatsApp before paying by JazzCash or Easypaisa, and keep that thread as your receipt."
           ]
         }
       ],
@@ -8954,7 +8963,8 @@
         "/blog/ai-agency-automation-pakistan-n8n-make/",
         "/blog/ai-phone-agents-whatsapp-bots-pakistan/",
         "/pricing/",
-        "/blog/ai-tools-for-clinics-pakistan/"
+        "/blog/ai-tools-for-clinics-pakistan/",
+        "/blog/ai-tools-for-real-estate-pakistan/"
       ],
       "keywords": [
         "ai tools for crm pakistan",
@@ -9431,6 +9441,102 @@
       "meta_description": "AI agent builder in Pakistan: no-code builders like n8n vs hiring an agency, hidden API and WhatsApp costs, and paying by JazzCash or Easypaisa.",
       "image": {
         "alt": "AI agent builder in Pakistan guide comparing no-code workflow builders with hiring an agency",
+        "height": 630,
+        "src": "/assets/brand-icon.webp",
+        "width": 1200
+      }
+    },
+    {
+      "path": "/blog/ai-tools-for-real-estate-pakistan/",
+      "title": "AI Tools for Property Dealers in Pakistan: Listings, Posters and WhatsApp Leads",
+      "description": "AI tools for property dealers in Pakistan explained: listing copy, posters, walkthrough captions and WhatsApp lead follow-up, with the privacy and verification rules that come first.",
+      "datePublished": "2027-01-02",
+      "dateLabel": "2 January 2027",
+      "dateModified": "2027-01-02",
+      "dateModifiedLabel": "2 January 2027",
+      "summary": "For a property dealer in Pakistan, AI earns its keep on three repeated jobs: writing the listing, making the poster or walkthrough video, and replying to the same buyer questions on WhatsApp. A private general assistant for listing copy and follow-up drafts, a design tool for posters, and a caption tool for video cover most small offices. It must never invent a plot size, price, NOC or legal status, and buyer names, numbers and CNIC copies must never go into a shared or slot account. AI Tools Zone sells general subscriptions, not property CRM or listing software; confirm current availability and price on WhatsApp before payment.",
+      "sections": [
+        {
+          "heading": "Start with the listing, not the tool stack",
+          "paragraphs": [
+            "The listing is the job you repeat most, so it is where an AI property description generator in Pakistan actually saves time. Give a general assistant the verified facts only - area in marla or kanal, block and phase, facing, road width, demand, and what is genuinely nearby - and ask for two versions: a short WhatsApp broadcast and a longer portal description in simple English, with a Roman Urdu version if your buyers read that faster. ChatGPT for real estate agents in Pakistan works the same way: the assistant drafts, you correct every number before it goes out.",
+            "The hard rule is verification. AI will happily invent a corner plot, a park-facing view, an approved NOC or a possession date if your prompt is vague, and a wrong claim in a property ad is not a typo - it is a dispute with a buyer who travelled for a site visit. Keep a one-page fact sheet per property, paste from that sheet only, and delete any sentence the sheet does not support. If a detail is unconfirmed, the listing says so."
+          ]
+        },
+        {
+          "heading": "Posters, captions and walkthrough video",
+          "paragraphs": [
+            "Canva Pro for real estate in Pakistan is the poster layer: one locked template with your office name, number and logo, then swap the photo, area and demand per property so every Facebook post and WhatsApp status looks like the same office. Keep the demand and contact number large enough to read on a phone without zooming, and use your own site photos - a stock photo of a house you are not selling misleads buyers and wastes your own site-visit time.",
+            "For walkthrough reels, CapCut-style auto-captions matter because most buyers watch on mute. Film in daylight, say the area, block and demand out loud in the first five seconds so the captions carry them, and check the caption text before posting - AI captions regularly mangle block names, marla figures and phone numbers. A caption generator is a draft, not a proofreader."
+          ]
+        },
+        {
+          "heading": "WhatsApp leads: draft fast, send yourself",
+          "paragraphs": [
+            "Most dealer leads arrive on WhatsApp, so the realistic gain is speed with a human still sending. Keep approved reply drafts for the five questions every buyer asks - exact location pin, demand and whether it is negotiable, visit timing, payment plan if any, and documents available - and let AI personalise the draft with the buyer's name and the property they asked about. You read, adjust and send; a wrong demand sent automatically costs more trust than a ten-minute delay.",
+            "Two limits before buying anything sold as a WhatsApp AI agent for property. Only message people who gave you their number and agreed to hear from you, and honour opt-outs - that is WhatsApp's own business policy, not a suggestion. And proper automation needs the official WhatsApp Business API with its own setup and per-conversation costs; tools automating a personal number risk restrictions. AI Tools Zone does not sell a WhatsApp agent or property CRM - if a seller offers one, ask in writing whether it uses the official API, where buyer data is stored, and who can read the chats."
+          ]
+        },
+        {
+          "heading": "Buyer data and access type: the privacy rule",
+          "paragraphs": [
+            "Property work collects sensitive data - buyer names, mobile numbers, CNIC copies, token and bayana details, and seller documents. Never paste any of that into a shared or slot account, where other users may see chat history. On the current AI Tools Zone catalog, Claude Pro is Shared access and Gemini Pro is Slot access, so both are for public marketing copy only, with identifiers stripped out. ChatGPT Plus and CapCut Pro are listed with Private access, and Canva Pro Edu is Invitation access - the safer home for office work, and still no reason to upload CNIC copies or agreements into any AI chat.",
+            "Keep the real record - buyer register, demand history, token receipts - in your existing register, sheet or CRM, backed up outside any AI tool. AI drafts the message; your record stays the legal record. The same caution applies to sales-team follow-up lists: ai tools for sales teams in Pakistan only help if the underlying lead list is accurate and private."
+          ]
+        },
+        {
+          "heading": "A sensible starter stack, and who should skip it",
+          "paragraphs": [
+            "One private general assistant for listings and replies, plus a design tool for posters, covers most small offices; add a caption tool only when you post walkthrough video every week. Buying three chatbots that all write listings is the common waste - among the best ai tools for business in Pakistan for a dealer, the second chatbot is rarely the bottleneck. Buy locally the way other Pakistani professionals do: JazzCash, Easypaisa or bank transfer, with exact plan name, access type (Private, Shared, Invitation or Slot), duration, delivery time and replacement warranty confirmed in writing first. Confirm the current price on WhatsApp before payment, and keep that thread as your receipt.",
+            "Skip AI tools for now if nobody in the office will check drafts before they reach buyers, or if your listings are mostly unverified forwards from other dealers - AI will only make unverified inventory look more polished. Fix the fact sheet and the lead register first; then the tools above multiply work that is already honest."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "name": "WhatsApp Business Messaging Policy",
+          "url": "https://whatsappbusiness.com/policy/"
+        }
+      ],
+      "faq": [
+        [
+          "Property dealer ke liye pehla AI tool konsa loon?",
+          "Pehle ek Private general assistant listing copy aur WhatsApp reply drafts ke liye, phir poster ke liye design tool. Buyer ka naam, number ya CNIC kabhi shared account mein na dalen. Current availability aur price payment se pehle WhatsApp par confirm karein."
+        ],
+        [
+          "Can AI write my property listing description?",
+          "Yes, from a verified fact sheet - area, block, facing, demand and genuine nearby points. Delete any sentence the sheet does not support; AI must never invent plot size, NOC, possession or legal status."
+        ],
+        [
+          "Is a shared AI account safe for buyer data?",
+          "No. On Shared or Slot access other users may see chat history, so never enter buyer names, numbers, CNIC copies or token details. Use Private access for office work and still keep documents out of AI chats."
+        ],
+        [
+          "Does AI Tools Zone sell property CRM or a WhatsApp agent?",
+          "No. AI Tools Zone sells general AI subscriptions only - no property CRM, listing portal or WhatsApp agent. This guide covers the subscription layer around your existing register or CRM."
+        ],
+        [
+          "How can a property dealer in Pakistan pay without an international card?",
+          "Through local sellers accepting JazzCash, Easypaisa or bank transfer, with plan name, access type, duration, delivery time and warranty confirmed in writing. Confirm the current price on WhatsApp before payment."
+        ]
+      ],
+      "related": [
+        "/products/chatgpt-plus/",
+        "/blog/ai-tools-for-crm-pakistan/",
+        "/blog/ai-phone-agents-whatsapp-bots-pakistan/",
+        "/products/canva-pro-edu/",
+        "/pricing/"
+      ],
+      "keywords": [
+        "ai tools for property dealers pakistan",
+        "chatgpt for real estate agents pakistan",
+        "ai property description generator pakistan",
+        "canva pro for real estate pakistan"
+      ],
+      "meta_title": "AI Tools for Property Dealers in Pakistan Guide",
+      "meta_description": "AI tools for property dealers in Pakistan: listing copy, posters, video captions and WhatsApp leads, with privacy rules and JazzCash payment notes.",
+      "image": {
+        "alt": "AI tools for property dealers in Pakistan guide covering listings, posters and WhatsApp lead replies",
         "height": 630,
         "src": "/assets/brand-icon.webp",
         "width": 1200
