@@ -121,7 +121,8 @@
         "/blog/ai-agency-automation-pakistan-n8n-make/",
         "/blog/ai-tools-for-shopify-pakistan/",
         "/blog/ai-tools-for-crm-pakistan/",
-        "/blog/ai-tools-for-clinics-pakistan/"
+        "/blog/ai-tools-for-clinics-pakistan/",
+        "/blog/ai-agent-builder-pakistan/"
       ],
       "keywords": [
         "AI phone agents Pakistan",
@@ -2306,7 +2307,8 @@
         "/blog/ai-phone-agents-whatsapp-bots-pakistan/",
         "/use-cases/ai-tools-for-business/",
         "/use-cases/ai-tools-for-developers/",
-        "/blog/ai-tools-for-crm-pakistan/"
+        "/blog/ai-tools-for-crm-pakistan/",
+        "/blog/ai-agent-builder-pakistan/"
       ],
       "keywords": [
         "ai agency automation pakistan",
@@ -5708,8 +5710,8 @@
       "description": "Descript Creator costs PKR 5,320/month in Pakistan at AI Tools Zone — compared with Descript's official $35/month ($24 on annual billing), with plans, PKR maths, delivery and warranty explained.",
       "datePublished": "2026-11-25",
       "dateLabel": "25 November 2026",
-      "dateModified": "2026-11-25",
-      "dateModifiedLabel": "25 November 2026",
+      "dateModified": "2027-01-01",
+      "dateModifiedLabel": "1 January 2027",
       "summary": "Descript Creator costs PKR 5,320 for one month at AI Tools Zone — private access, delivery in 15–30 minutes, 7-day replacement warranty, payable by JazzCash, Easypaisa, SadaPay, NayaPay, Raast or bank transfer. Direct from Descript, Creator is $35/month billed monthly (about PKR 9,680) or $24/month billed annually (about PKR 6,640), before your bank's exchange margin and the 0.5%/1% Section 236Y tax. This guide compares every current Descript plan in PKR and explains what the local price actually buys.",
       "include_faq_schema": true,
       "keywords": [
@@ -5854,6 +5856,14 @@
             "AI credits and media hours reset monthly and do not roll over — heavy AI generation can still need a top-up",
             "One language per file: Descript transcribes a single language per file, so mixed Urdu-English recordings are a poor fit"
           ]
+        },
+        {
+          "heading": "The two-meter budget: media hours are not AI credits",
+          "paragraphs": [
+            "Descript Creator runs on two separate monthly meters, and confusing them is how creators run out mid-month. Media hours are the length of audio or video you bring in for transcription and editing - Creator includes about 30 media hours a month. AI credits pay for generative actions such as AI voice, captions styling, eye-contact correction and other AI effects - Creator includes about 800 credits a month. Unused amounts do not roll over, so a quiet month does not bank credits for a busy one.",
+            "Worked example one: a podcast editor publishing four 45-minute episodes a month imports roughly 3 media hours - a tenth of the media meter - but if every episode uses AI captions, filler-word removal and a generated intro voice, the credit meter is the one to watch. Worked example two: a teacher uploading thirty 1-hour recorded lectures hits the 30 media-hour ceiling exactly, even if they never touch an AI effect. Same plan, opposite bottleneck - check which meter your last month would have drained before renewing.",
+            "Pakistan-specific check: before paying by JazzCash or Easypaisa, write down last month's imported hours and AI actions, then confirm plan name, access type, duration, delivery time and replacement warranty on WhatsApp. If your bottleneck is only transcription volume, a cheaper tier or a caption-only tool may serve you better than Creator; if it is AI effects on a few long videos, Creator's credit meter is what you are really buying."
+          ]
         }
       ],
       "references": [
@@ -5900,8 +5910,8 @@
         "/pricing/",
         "/blog/capcut-pro-price-in-pakistan/"
       ],
-      "meta_title": "Descript Price in Pakistan: Creator PKR 5,320/mo",
-      "meta_description": "Descript Creator in Pakistan: PKR 5,320/month from AI Tools Zone vs $35/mo direct. Plans, PKR maths, delivery, warranty and what you actually get."
+      "meta_title": "Descript Price in Pakistan | Creator Plan & Budget",
+      "meta_description": "Descript price in Pakistan for Creator, with a two-meter budget worksheet: media hours vs AI credits, worked examples, and JazzCash payment notes."
     },
     {
       "path": "/blog/december-ai-tools-deals-pakistan/",
@@ -9328,6 +9338,99 @@
       "meta_description": "AI tools for clinics in Pakistan: WhatsApp appointments, referral drafting and research help, plus privacy rules. Pay with JazzCash or Easypaisa.",
       "image": {
         "alt": "AI tools for clinics in Pakistan guide covering WhatsApp appointments, admin drafting and patient privacy rules",
+        "height": 630,
+        "src": "/assets/brand-icon.webp",
+        "width": 1200
+      }
+    },
+    {
+      "path": "/blog/ai-agent-builder-pakistan/",
+      "title": "AI Agent Builder in Pakistan: Build It Yourself or Hire?",
+      "description": "AI agent builder options in Pakistan compared honestly: no-code workflow builders like n8n, chatbot tools, and when hiring an agency actually makes sense.",
+      "datePublished": "2027-01-01",
+      "dateLabel": "1 January 2027",
+      "dateModified": "2027-01-01",
+      "dateModifiedLabel": "1 January 2027",
+      "summary": "Searching for an AI agent builder in Pakistan usually returns agencies selling custom builds, but most small businesses do not need a custom agent first - they need one narrow job automated well, such as sorting WhatsApp enquiries, drafting replies for a human to approve, or moving leads into a sheet. A visual workflow builder such as n8n, paired with a general AI assistant, covers that stage without a developer. AI Tools Zone sells subscriptions only - no API keys and no custom building service - so confirm current availability and price on WhatsApp before payment.",
+      "sections": [
+        {
+          "heading": "Builder, chatbot, or agency: which one do you actually need?",
+          "paragraphs": [
+            "These three get mixed up in almost every quote. A chatbot answers questions from a script or knowledge base. An AI agent goes further: it decides steps, calls other tools, and can update records - which is exactly why it needs limits and human approval on anything customer-facing. An agency build is a service, where someone else designs, connects and maintains that system for you, usually for a one-time build fee plus monthly running costs for the model, hosting and message channels.",
+            "Use this test before paying anyone. If the steps are always the same - new lead arrives, save it, notify sales, send a template reply - that is plain automation, and a workflow builder does it cheaper and more predictably than an agent deciding each time. You only need agent behaviour when the input genuinely varies and someone still reviews the output before it reaches a customer."
+          ]
+        },
+        {
+          "heading": "What a no-code agent builder can realistically do",
+          "paragraphs": [
+            "A visual builder such as n8n connects apps through nodes and webhooks: a form or WhatsApp message comes in, an AI step classifies or drafts, and the result lands in Google Sheets, a CRM, or back to your team for approval. AI Tools Zone lists n8n Starter with Private access for 1 Year, delivery in 1-2 hours and a 30-day replacement warranty - confirm the current price on WhatsApp before payment, and confirm exact execution limits for your intended use in the same chat.",
+            "Start with one workflow that already costs you time every day. Good first builds in Pakistan: turning WhatsApp enquiries into a sorted lead list with duplicates flagged, drafting first replies in Roman Urdu or English for staff to approve, and summarising the day's orders or appointments into one evening message. Each keeps a human in the loop, so a wrong AI draft never reaches a customer."
+          ]
+        },
+        {
+          "heading": "The costs nobody puts in the first quote",
+          "paragraphs": [
+            "A builder subscription is only one line. If your workflow calls an AI model through an API, that usage is billed separately by the model provider to whoever owns the API account - AI Tools Zone does not sell API keys, so budget for that account yourself or ask an agency whose account the usage runs on and what happens if you leave. WhatsApp automation at scale needs the official WhatsApp Business API, where Meta charges per conversation; tools promising unlimited automated replies on a personal number risk your number being restricted.",
+            "Also count maintenance. Price lists change, staff change, and a workflow nobody owns quietly starts sending stale replies. Name one person who checks the workflow weekly, keep a simple log of what it sent, and review a sample of AI drafts every week - that log is also your evidence if a customer disputes a message."
+          ]
+        },
+        {
+          "heading": "AI website builder is a different purchase",
+          "paragraphs": [
+            "Supporting searches often mix in ai website builder pakistan, but that is a separate job: tools such as Bolt.new or Lovable generate a website or app interface from a prompt, while an agent builder connects systems behind the scenes. A shop usually needs the website first and automation second; buying an agent builder to fix a missing website, or a website builder to answer WhatsApp leads, wastes both budgets. Decide which problem you have this month and buy for that one."
+          ]
+        },
+        {
+          "heading": "Who should hire an agency instead?",
+          "paragraphs": [
+            "Hire when the agent must connect a custom system with no ready integration, when it will act without human review on payments or records, or when nobody on your team will maintain it. Get the scope in writing: which systems, what the agent may do without approval, where data is stored, whose accounts everything runs in, and what you receive if you stop paying. If a quote cannot answer those five points, it is not ready to sign - however impressive the demo."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "name": "n8n documentation - AI and LangChain nodes",
+          "url": "https://docs.n8n.io/advanced-ai/"
+        }
+      ],
+      "faq": [
+        [
+          "Pakistan mein AI agent builder konsa best hai?",
+          "Choti business ke liye pehle ek visual workflow builder (jaise n8n) aur ek general AI assistant kaafi hai - ek narrow kaam automate karein, human approval ke saath. Custom agency build tab lein jab custom system connect karna ho ya koi maintain karne wala na ho. Current price payment se pehle WhatsApp par confirm karein."
+        ],
+        [
+          "Does AI Tools Zone build AI agents for businesses?",
+          "No. AI Tools Zone sells subscriptions only - no API keys and no custom building service. This guide helps you choose between a builder tool and hiring an agency; confirm subscription availability and price on WhatsApp."
+        ],
+        [
+          "Can an AI agent reply on my WhatsApp number automatically?",
+          "Proper automation needs the official WhatsApp Business API, with per-conversation charges from Meta. Tools automating a personal number risk restrictions. A safer start is AI drafting replies that your staff approve and send."
+        ],
+        [
+          "What extra costs come with an AI agent builder?",
+          "Model API usage billed by the provider, possible WhatsApp API conversation fees, hosting if you self-host, and weekly maintenance time. Ask whose accounts everything runs in before paying any quote."
+        ],
+        [
+          "How can I pay for a builder subscription in Pakistan?",
+          "Through local sellers accepting JazzCash, Easypaisa or bank transfer, with plan name, access type, duration, delivery time and warranty confirmed in writing. Confirm the current price on WhatsApp before payment."
+        ]
+      ],
+      "related": [
+        "/products/n8n-starter/",
+        "/blog/ai-phone-agents-whatsapp-bots-pakistan/",
+        "/blog/ai-tools-for-crm-pakistan/",
+        "/blog/ai-agency-automation-pakistan-n8n-make/",
+        "/pricing/"
+      ],
+      "keywords": [
+        "ai agent builder pakistan",
+        "ai website builder pakistan",
+        "no code ai agent builder"
+      ],
+      "meta_title": "AI Agent Builder in Pakistan | Build or Hire Guide",
+      "meta_description": "AI agent builder in Pakistan: no-code builders like n8n vs hiring an agency, hidden API and WhatsApp costs, and paying by JazzCash or Easypaisa.",
+      "image": {
+        "alt": "AI agent builder in Pakistan guide comparing no-code workflow builders with hiring an agency",
         "height": 630,
         "src": "/assets/brand-icon.webp",
         "width": 1200
